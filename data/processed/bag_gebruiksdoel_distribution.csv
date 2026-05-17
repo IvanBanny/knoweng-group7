@@ -1,0 +1,825 @@
+gebruiksdoel,n
+woonfunctie,8456351
+overige gebruiksfunctie,445392
+industriefunctie,266015
+logiesfunctie,166993
+winkelfunctie,129145
+kantoorfunctie,97492
+bijeenkomstfunctie,67529
+"industriefunctie,woonfunctie",59715
+"gezondheidszorgfunctie,woonfunctie",48484
+gezondheidszorgfunctie,24114
+"industriefunctie,kantoorfunctie",21988
+"winkelfunctie,woonfunctie",17412
+onderwijsfunctie,13292
+"industriefunctie,winkelfunctie",12358
+sportfunctie,10010
+"kantoorfunctie,woonfunctie",9952
+"logiesfunctie,woonfunctie",9394
+"bijeenkomstfunctie,woonfunctie",7356
+"overige gebruiksfunctie,woonfunctie",5641
+"onderwijsfunctie,woonfunctie",5235
+"woonfunctie,industriefunctie",4322
+"kantoorfunctie,industriefunctie",3676
+"bijeenkomstfunctie,kantoorfunctie",2204
+"bijeenkomstfunctie,sportfunctie",2062
+"woonfunctie,gezondheidszorgfunctie",1700
+"kantoorfunctie,winkelfunctie",1673
+"bijeenkomstfunctie,winkelfunctie",1641
+"industriefunctie,overige gebruiksfunctie",1614
+"kantoorfunctie,overige gebruiksfunctie",1355
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie",1311
+"bijeenkomstfunctie,industriefunctie",1264
+"bijeenkomstfunctie,logiesfunctie",1092
+"gezondheidszorgfunctie,kantoorfunctie",1089
+"bijeenkomstfunctie,onderwijsfunctie",881
+"industriefunctie,kantoorfunctie,winkelfunctie",853
+"bijeenkomstfunctie,overige gebruiksfunctie",830
+"woonfunctie,logiesfunctie",822
+"woonfunctie,kantoorfunctie",634
+"bijeenkomstfunctie,gezondheidszorgfunctie",605
+"woonfunctie,winkelfunctie",596
+"overige gebruiksfunctie,winkelfunctie",582
+"winkelfunctie,industriefunctie",541
+"industriefunctie,kantoorfunctie,woonfunctie",508
+"kantoorfunctie,winkelfunctie,woonfunctie",485
+"industriefunctie,winkelfunctie,woonfunctie",426
+"woonfunctie,overige gebruiksfunctie",379
+"kantoorfunctie,onderwijsfunctie",349
+"woonfunctie,bijeenkomstfunctie",347
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie",346
+"bijeenkomstfunctie,logiesfunctie,woonfunctie",339
+"winkelfunctie,kantoorfunctie",333
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie",283
+"industriefunctie,logiesfunctie,woonfunctie",263
+"woonfunctie,onderwijsfunctie",256
+"industriefunctie,logiesfunctie",251
+"bijeenkomstfunctie,kantoorfunctie,winkelfunctie",241
+"bijeenkomstfunctie,kantoorfunctie,woonfunctie",235
+"gezondheidszorgfunctie,winkelfunctie",227
+"overige gebruiksfunctie,industriefunctie",219
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie",216
+"sportfunctie,woonfunctie",198
+"winkelfunctie,bijeenkomstfunctie",196
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie",189
+"bijeenkomstfunctie,gezondheidszorgfunctie,woonfunctie",186
+"kantoorfunctie,bijeenkomstfunctie",178
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie",176
+"onderwijsfunctie,sportfunctie",175
+"bijeenkomstfunctie,industriefunctie,winkelfunctie",174
+"kantoorfunctie,logiesfunctie",173
+"bijeenkomstfunctie,industriefunctie,woonfunctie",173
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,winkelfunctie",169
+"gezondheidszorgfunctie,kantoorfunctie,woonfunctie",166
+"logiesfunctie,overige gebruiksfunctie",165
+"kantoorfunctie,sportfunctie",162
+"bijeenkomstfunctie,winkelfunctie,woonfunctie",156
+"logiesfunctie,bijeenkomstfunctie",151
+"gezondheidszorgfunctie,bijeenkomstfunctie",151
+"gezondheidszorgfunctie,overige gebruiksfunctie",149
+"industriefunctie,sportfunctie",146
+"overige gebruiksfunctie,bijeenkomstfunctie",145
+"industriefunctie,overige gebruiksfunctie,woonfunctie",143
+"bijeenkomstfunctie,kantoorfunctie,industriefunctie",132
+"gezondheidszorgfunctie,sportfunctie",127
+"gezondheidszorgfunctie,industriefunctie",126
+"gezondheidszorgfunctie,logiesfunctie",124
+"overige gebruiksfunctie,kantoorfunctie",122
+"bijeenkomstfunctie,kantoorfunctie,sportfunctie",119
+"industriefunctie,bijeenkomstfunctie,kantoorfunctie",105
+"overige gebruiksfunctie,sportfunctie",100
+"kantoorfunctie,overige gebruiksfunctie,winkelfunctie",100
+"bijeenkomstfunctie,onderwijsfunctie,sportfunctie",99
+"industriefunctie,onderwijsfunctie",98
+"sportfunctie,bijeenkomstfunctie",96
+"sportfunctie,winkelfunctie",93
+"overige gebruiksfunctie,winkelfunctie,woonfunctie",93
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie",91
+"industriefunctie,bijeenkomstfunctie",89
+"bijeenkomstfunctie,overige gebruiksfunctie,winkelfunctie",83
+"industriefunctie,overige gebruiksfunctie,winkelfunctie",82
+"bijeenkomstfunctie,overige gebruiksfunctie,sportfunctie",82
+"gezondheidszorgfunctie,kantoorfunctie,winkelfunctie,bijeenkomstfunctie",80
+"kantoorfunctie,bijeenkomstfunctie,industriefunctie",78
+"onderwijsfunctie,overige gebruiksfunctie",77
+"kantoorfunctie,overige gebruiksfunctie,woonfunctie",77
+"kantoorfunctie,gezondheidszorgfunctie",74
+"gezondheidszorgfunctie,overige gebruiksfunctie,woonfunctie",72
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie",69
+"onderwijsfunctie,bijeenkomstfunctie",68
+"gezondheidszorgfunctie,logiesfunctie,woonfunctie",66
+"logiesfunctie,winkelfunctie,woonfunctie",59
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",57
+celfunctie,54
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",51
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie",51
+"logiesfunctie,winkelfunctie",49
+"winkelfunctie,industriefunctie,kantoorfunctie",48
+"celfunctie,kantoorfunctie",48
+"bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie",48
+"bijeenkomstfunctie,overige gebruiksfunctie,woonfunctie",47
+"winkelfunctie,bijeenkomstfunctie,kantoorfunctie",46
+"gezondheidszorgfunctie,onderwijsfunctie",46
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",46
+"winkelfunctie,overige gebruiksfunctie",44
+"gezondheidszorgfunctie,industriefunctie,woonfunctie",43
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",43
+"industriefunctie,winkelfunctie,kantoorfunctie",41
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",41
+"kantoorfunctie,logiesfunctie,woonfunctie",40
+"celfunctie,woonfunctie",40
+"winkelfunctie,kantoorfunctie,industriefunctie",37
+"bijeenkomstfunctie,industriefunctie,logiesfunctie",36
+"bijeenkomstfunctie,gezondheidszorgfunctie,overige gebruiksfunctie",36
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,woonfunctie",36
+"industriefunctie,woonfunctie,kantoorfunctie",35
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie,winkelfunctie",35
+"winkelfunctie,gezondheidszorgfunctie",33
+"logiesfunctie,overige gebruiksfunctie,woonfunctie",32
+"bijeenkomstfunctie,logiesfunctie,sportfunctie",32
+"kantoorfunctie,winkelfunctie,industriefunctie",31
+"kantoorfunctie,winkelfunctie,bijeenkomstfunctie",31
+"winkelfunctie,industriefunctie,woonfunctie",30
+"gezondheidszorgfunctie,bijeenkomstfunctie,woonfunctie",30
+"logiesfunctie,onderwijsfunctie",29
+"industriefunctie,kantoorfunctie,onderwijsfunctie",28
+"gezondheidszorgfunctie,bijeenkomstfunctie,kantoorfunctie",28
+"bijeenkomstfunctie,onderwijsfunctie,overige gebruiksfunctie",28
+"bijeenkomstfunctie,gezondheidszorgfunctie,sportfunctie",28
+"gezondheidszorgfunctie,onderwijsfunctie,woonfunctie",26
+"gezondheidszorgfunctie,industriefunctie,kantoorfunctie",26
+"woonfunctie,sportfunctie",25
+"kantoorfunctie,industriefunctie,winkelfunctie",25
+"gezondheidszorgfunctie,kantoorfunctie,winkelfunctie",25
+"bijeenkomstfunctie,sportfunctie,winkelfunctie",25
+"bijeenkomstfunctie,logiesfunctie,winkelfunctie",25
+"bijeenkomstfunctie,industriefunctie,sportfunctie",25
+"logiesfunctie,sportfunctie",24
+"industriefunctie,kantoorfunctie,logiesfunctie",24
+"industriefunctie,kantoorfunctie,bijeenkomstfunctie",24
+"gezondheidszorgfunctie,winkelfunctie,woonfunctie",23
+"bijeenkomstfunctie,woonfunctie,logiesfunctie",22
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",21
+"kantoorfunctie,industriefunctie,bijeenkomstfunctie",21
+"industriefunctie,kantoorfunctie,sportfunctie",21
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,woonfunctie",21
+"bijeenkomstfunctie,kantoorfunctie,winkelfunctie,woonfunctie",20
+"woonfunctie,industriefunctie,logiesfunctie",19
+"overige gebruiksfunctie,logiesfunctie",19
+"logiesfunctie,woonfunctie,bijeenkomstfunctie",19
+"logiesfunctie,bijeenkomstfunctie,woonfunctie",19
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie",19
+"logiesfunctie,industriefunctie",18
+"kantoorfunctie,woonfunctie,industriefunctie",18
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie",18
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",18
+"winkelfunctie,woonfunctie,industriefunctie",17
+"logiesfunctie,gezondheidszorgfunctie",17
+"industriefunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",17
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie",17
+"winkelfunctie,sportfunctie",16
+"winkelfunctie,kantoorfunctie,bijeenkomstfunctie",16
+"onderwijsfunctie,winkelfunctie",16
+"gezondheidszorgfunctie,kantoorfunctie,sportfunctie",16
+"bijeenkomstfunctie,sportfunctie,woonfunctie",16
+"kantoorfunctie,onderwijsfunctie,woonfunctie",15
+"industriefunctie,overige gebruiksfunctie,kantoorfunctie",15
+"bijeenkomstfunctie,kantoorfunctie,industriefunctie,winkelfunctie",15
+"bijeenkomstfunctie,industriefunctie,winkelfunctie,woonfunctie",15
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie",15
+"winkelfunctie,bijeenkomstfunctie,woonfunctie",14
+"sportfunctie,onderwijsfunctie",14
+"logiesfunctie,kantoorfunctie",14
+"kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",14
+"industriefunctie,kantoorfunctie,winkelfunctie,woonfunctie",14
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",14
+"bijeenkomstfunctie,industriefunctie,onderwijsfunctie",14
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,woonfunctie",14
+"bijeenkomstfunctie,gezondheidszorgfunctie,overige gebruiksfunctie,woonfunctie",14
+"winkelfunctie,woonfunctie,bijeenkomstfunctie",13
+"logiesfunctie,sportfunctie,woonfunctie",13
+"kantoorfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",13
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie",13
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,winkelfunctie",13
+"woonfunctie,industriefunctie,winkelfunctie",12
+"winkelfunctie,bijeenkomstfunctie,industriefunctie",12
+"kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",12
+"kantoorfunctie,onderwijsfunctie,sportfunctie",12
+"bijeenkomstfunctie,onderwijsfunctie,woonfunctie",12
+"bijeenkomstfunctie,kantoorfunctie,sportfunctie,winkelfunctie",12
+"bijeenkomstfunctie,gezondheidszorgfunctie,logiesfunctie",12
+"woonfunctie,bijeenkomstfunctie,industriefunctie",11
+"onderwijsfunctie,bijeenkomstfunctie,kantoorfunctie",11
+"logiesfunctie,woonfunctie,industriefunctie",11
+"kantoorfunctie,bijeenkomstfunctie,woonfunctie",11
+"bijeenkomstfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",11
+"overige gebruiksfunctie,kantoorfunctie,industriefunctie",10
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie",10
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,industriefunctie",10
+"logiesfunctie,industriefunctie,woonfunctie",10
+"industriefunctie,sportfunctie,woonfunctie",10
+"industriefunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",10
+"bijeenkomstfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",10
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",10
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,woonfunctie",10
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie",10
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie",10
+"woonfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",9
+"sportfunctie,industriefunctie",9
+"onderwijsfunctie,kantoorfunctie",9
+"logiesfunctie,bijeenkomstfunctie,kantoorfunctie",9
+"kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",9
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",9
+"gezondheidszorgfunctie,woonfunctie,bijeenkomstfunctie",9
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,sportfunctie,winkelfunctie",9
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,sportfunctie",9
+"bijeenkomstfunctie,gezondheidszorgfunctie,winkelfunctie",9
+"winkelfunctie,bijeenkomstfunctie,industriefunctie,kantoorfunctie",8
+"sportfunctie,kantoorfunctie",8
+"overige gebruiksfunctie,gezondheidszorgfunctie",8
+"overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",8
+"kantoorfunctie,sportfunctie,winkelfunctie",8
+"kantoorfunctie,overige gebruiksfunctie,industriefunctie",8
+"kantoorfunctie,onderwijsfunctie,bijeenkomstfunctie",8
+"industriefunctie,sportfunctie,winkelfunctie",8
+"gezondheidszorgfunctie,industriefunctie,winkelfunctie",8
+"bijeenkomstfunctie,woonfunctie,winkelfunctie",8
+"bijeenkomstfunctie,woonfunctie,industriefunctie",8
+"bijeenkomstfunctie,winkelfunctie,kantoorfunctie",8
+"bijeenkomstfunctie,logiesfunctie,winkelfunctie,woonfunctie",8
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie",8
+"woonfunctie,industriefunctie,bijeenkomstfunctie",7
+"winkelfunctie,woonfunctie,kantoorfunctie",7
+"winkelfunctie,logiesfunctie",7
+"kantoorfunctie,woonfunctie,winkelfunctie",7
+"industriefunctie,bijeenkomstfunctie,woonfunctie",7
+"industriefunctie,bijeenkomstfunctie,winkelfunctie,kantoorfunctie",7
+"gezondheidszorgfunctie,sportfunctie,winkelfunctie",7
+"bijeenkomstfunctie,woonfunctie,kantoorfunctie",7
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,sportfunctie",7
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,winkelfunctie,woonfunctie",7
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",7
+"woonfunctie,bijeenkomstfunctie,logiesfunctie",6
+"winkelfunctie,overige gebruiksfunctie,kantoorfunctie",6
+"winkelfunctie,overige gebruiksfunctie,bijeenkomstfunctie",6
+"winkelfunctie,bijeenkomstfunctie,overige gebruiksfunctie",6
+"winkelfunctie,bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie",6
+"overige gebruiksfunctie,bijeenkomstfunctie,sportfunctie",6
+"kantoorfunctie,overige gebruiksfunctie,sportfunctie",6
+"kantoorfunctie,bijeenkomstfunctie,sportfunctie",6
+"kantoorfunctie,bijeenkomstfunctie,overige gebruiksfunctie",6
+"kantoorfunctie,bijeenkomstfunctie,onderwijsfunctie",6
+"gezondheidszorgfunctie,kantoorfunctie,logiesfunctie",6
+"gezondheidszorgfunctie,kantoorfunctie,bijeenkomstfunctie",6
+"bijeenkomstfunctie,sportfunctie,winkelfunctie,woonfunctie",6
+"bijeenkomstfunctie,logiesfunctie,onderwijsfunctie",6
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie",6
+"woonfunctie,celfunctie",5
+"winkelfunctie,logiesfunctie,woonfunctie",5
+"winkelfunctie,industriefunctie,bijeenkomstfunctie,kantoorfunctie",5
+"winkelfunctie,industriefunctie,bijeenkomstfunctie",5
+"sportfunctie,overige gebruiksfunctie",5
+"sportfunctie,gezondheidszorgfunctie",5
+"sportfunctie,bijeenkomstfunctie,kantoorfunctie",5
+"overige gebruiksfunctie,sportfunctie,winkelfunctie",5
+"kantoorfunctie,winkelfunctie,bijeenkomstfunctie,industriefunctie",5
+"kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",5
+"kantoorfunctie,logiesfunctie,winkelfunctie",5
+"kantoorfunctie,logiesfunctie,overige gebruiksfunctie",5
+"kantoorfunctie,industriefunctie,overige gebruiksfunctie",5
+"kantoorfunctie,industriefunctie,bijeenkomstfunctie,overige gebruiksfunctie",5
+"industriefunctie,onderwijsfunctie,woonfunctie",5
+"gezondheidszorgfunctie,woonfunctie,kantoorfunctie",5
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",5
+"celfunctie,overige gebruiksfunctie",5
+"bijeenkomstfunctie,winkelfunctie,industriefunctie",5
+"bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie",5
+"bijeenkomstfunctie,onderwijsfunctie,winkelfunctie",5
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",5
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",5
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",5
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,sportfunctie",5
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",5
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie",5
+"woonfunctie,winkelfunctie,kantoorfunctie",4
+"woonfunctie,bijeenkomstfunctie,kantoorfunctie",4
+"winkelfunctie,woonfunctie,overige gebruiksfunctie",4
+"sportfunctie,winkelfunctie,woonfunctie",4
+"overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie",4
+"onderwijsfunctie,overige gebruiksfunctie,sportfunctie",4
+"logiesfunctie,woonfunctie,kantoorfunctie",4
+"logiesfunctie,overige gebruiksfunctie,bijeenkomstfunctie",4
+"logiesfunctie,kantoorfunctie,bijeenkomstfunctie",4
+"logiesfunctie,gezondheidszorgfunctie,woonfunctie",4
+"kantoorfunctie,sportfunctie,woonfunctie",4
+"kantoorfunctie,logiesfunctie,sportfunctie",4
+"kantoorfunctie,industriefunctie,woonfunctie",4
+"kantoorfunctie,bijeenkomstfunctie,logiesfunctie",4
+"kantoorfunctie,bijeenkomstfunctie,gezondheidszorgfunctie",4
+"industriefunctie,logiesfunctie,winkelfunctie,woonfunctie",4
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",4
+"industriefunctie,gezondheidszorgfunctie",4
+"gezondheidszorgfunctie,bijeenkomstfunctie,woonfunctie,kantoorfunctie",4
+"gezondheidszorgfunctie,bijeenkomstfunctie,sportfunctie",4
+"celfunctie,gezondheidszorgfunctie,woonfunctie",4
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",4
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,winkelfunctie",4
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",4
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie,sportfunctie",4
+"bijeenkomstfunctie,industriefunctie,onderwijsfunctie,overige gebruiksfunctie",4
+"bijeenkomstfunctie,gezondheidszorgfunctie,winkelfunctie,woonfunctie",4
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie,sportfunctie",4
+"bijeenkomstfunctie,gezondheidszorgfunctie,logiesfunctie,woonfunctie",4
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,overige gebruiksfunctie",4
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,winkelfunctie",4
+"bijeenkomstfunctie,celfunctie,woonfunctie",4
+"woonfunctie,sportfunctie,industriefunctie",3
+"woonfunctie,overige gebruiksfunctie,industriefunctie",3
+"woonfunctie,kantoorfunctie,bijeenkomstfunctie",3
+"woonfunctie,industriefunctie,kantoorfunctie",3
+"winkelfunctie,overige gebruiksfunctie,woonfunctie",3
+"winkelfunctie,kantoorfunctie,overige gebruiksfunctie",3
+"winkelfunctie,gezondheidszorgfunctie,woonfunctie",3
+"overige gebruiksfunctie,woonfunctie,logiesfunctie",3
+"overige gebruiksfunctie,woonfunctie,industriefunctie",3
+"overige gebruiksfunctie,kantoorfunctie,woonfunctie",3
+"overige gebruiksfunctie,gezondheidszorgfunctie,woonfunctie",3
+"overige gebruiksfunctie,bijeenkomstfunctie,onderwijsfunctie",3
+"overige gebruiksfunctie,bijeenkomstfunctie,logiesfunctie",3
+"onderwijsfunctie,winkelfunctie,woonfunctie",3
+"onderwijsfunctie,sportfunctie,woonfunctie",3
+"onderwijsfunctie,sportfunctie,bijeenkomstfunctie",3
+"onderwijsfunctie,overige gebruiksfunctie,woonfunctie",3
+"onderwijsfunctie,kantoorfunctie,industriefunctie",3
+"onderwijsfunctie,industriefunctie",3
+"logiesfunctie,woonfunctie,overige gebruiksfunctie",3
+"logiesfunctie,woonfunctie,gezondheidszorgfunctie",3
+"logiesfunctie,overige gebruiksfunctie,sportfunctie",3
+"logiesfunctie,bijeenkomstfunctie,overige gebruiksfunctie",3
+"kantoorfunctie,woonfunctie,bijeenkomstfunctie,gezondheidszorgfunctie",3
+"kantoorfunctie,celfunctie",3
+"industriefunctie,woonfunctie,winkelfunctie",3
+"industriefunctie,winkelfunctie,bijeenkomstfunctie,kantoorfunctie",3
+"industriefunctie,onderwijsfunctie,winkelfunctie",3
+"industriefunctie,onderwijsfunctie,overige gebruiksfunctie",3
+"industriefunctie,logiesfunctie,overige gebruiksfunctie",3
+"industriefunctie,bijeenkomstfunctie,overige gebruiksfunctie",3
+"gezondheidszorgfunctie,woonfunctie,logiesfunctie",3
+"gezondheidszorgfunctie,woonfunctie,industriefunctie",3
+"gezondheidszorgfunctie,sportfunctie,woonfunctie",3
+"gezondheidszorgfunctie,overige gebruiksfunctie,kantoorfunctie",3
+"gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie",3
+"gezondheidszorgfunctie,kantoorfunctie,logiesfunctie,woonfunctie",3
+"gezondheidszorgfunctie,kantoorfunctie,industriefunctie",3
+"gezondheidszorgfunctie,industriefunctie,winkelfunctie,woonfunctie",3
+"gezondheidszorgfunctie,industriefunctie,overige gebruiksfunctie",3
+"gezondheidszorgfunctie,bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie",3
+"gezondheidszorgfunctie,bijeenkomstfunctie,overige gebruiksfunctie",3
+"gezondheidszorgfunctie,bijeenkomstfunctie,logiesfunctie",3
+"gezondheidszorgfunctie,bijeenkomstfunctie,kantoorfunctie,woonfunctie",3
+"celfunctie,onderwijsfunctie",3
+"celfunctie,industriefunctie,kantoorfunctie",3
+"celfunctie,industriefunctie",3
+"bijeenkomstfunctie,woonfunctie,sportfunctie",3
+"bijeenkomstfunctie,winkelfunctie,kantoorfunctie,industriefunctie",3
+"bijeenkomstfunctie,sportfunctie,logiesfunctie",3
+"bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie,industriefunctie",3
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",3
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,sportfunctie",3
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie,overige gebruiksfunctie",3
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,winkelfunctie,woonfunctie",3
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",3
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,logiesfunctie,woonfunctie",3
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,logiesfunctie",3
+"bijeenkomstfunctie,celfunctie,kantoorfunctie,overige gebruiksfunctie",3
+"bijeenkomstfunctie,celfunctie,kantoorfunctie",3
+"woonfunctie,winkelfunctie,overige gebruiksfunctie",2
+"woonfunctie,winkelfunctie,logiesfunctie",2
+"woonfunctie,overige gebruiksfunctie,kantoorfunctie",2
+"woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie",2
+"woonfunctie,logiesfunctie,industriefunctie",2
+"woonfunctie,kantoorfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",2
+"woonfunctie,kantoorfunctie,gezondheidszorgfunctie",2
+"woonfunctie,gezondheidszorgfunctie,kantoorfunctie",2
+"winkelfunctie,woonfunctie,logiesfunctie",2
+"winkelfunctie,sportfunctie,bijeenkomstfunctie",2
+"winkelfunctie,kantoorfunctie,woonfunctie",2
+"winkelfunctie,kantoorfunctie,industriefunctie,bijeenkomstfunctie",2
+"winkelfunctie,industriefunctie,woonfunctie,kantoorfunctie",2
+"winkelfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",2
+"sportfunctie,woonfunctie,bijeenkomstfunctie",2
+"sportfunctie,kantoorfunctie,bijeenkomstfunctie",2
+"overige gebruiksfunctie,woonfunctie,kantoorfunctie",2
+"overige gebruiksfunctie,winkelfunctie,kantoorfunctie",2
+"overige gebruiksfunctie,winkelfunctie,bijeenkomstfunctie",2
+"overige gebruiksfunctie,kantoorfunctie,bijeenkomstfunctie,industriefunctie",2
+"overige gebruiksfunctie,industriefunctie,winkelfunctie",2
+"overige gebruiksfunctie,industriefunctie,logiesfunctie",2
+"overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie,industriefunctie",2
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,logiesfunctie",2
+"onderwijsfunctie,logiesfunctie",2
+"onderwijsfunctie,kantoorfunctie,bijeenkomstfunctie",2
+"onderwijsfunctie,bijeenkomstfunctie,woonfunctie",2
+"onderwijsfunctie,bijeenkomstfunctie,sportfunctie",2
+"onderwijsfunctie,bijeenkomstfunctie,kantoorfunctie,sportfunctie",2
+"logiesfunctie,bijeenkomstfunctie,sportfunctie",2
+"logiesfunctie,bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie",2
+"logiesfunctie,bijeenkomstfunctie,industriefunctie",2
+"kantoorfunctie,woonfunctie,industriefunctie,winkelfunctie",2
+"kantoorfunctie,winkelfunctie,overige gebruiksfunctie",2
+"kantoorfunctie,onderwijsfunctie,winkelfunctie",2
+"kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",2
+"kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",2
+"kantoorfunctie,logiesfunctie,bijeenkomstfunctie",2
+"kantoorfunctie,industriefunctie,bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie",2
+"kantoorfunctie,bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie",2
+"industriefunctie,woonfunctie,overige gebruiksfunctie",2
+"industriefunctie,woonfunctie,onderwijsfunctie",2
+"industriefunctie,woonfunctie,logiesfunctie",2
+"industriefunctie,woonfunctie,bijeenkomstfunctie",2
+"industriefunctie,winkelfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",2
+"industriefunctie,winkelfunctie,overige gebruiksfunctie",2
+"industriefunctie,winkelfunctie,bijeenkomstfunctie",2
+"industriefunctie,onderwijsfunctie,kantoorfunctie",2
+"industriefunctie,logiesfunctie,winkelfunctie",2
+"industriefunctie,logiesfunctie,bijeenkomstfunctie",2
+"industriefunctie,kantoorfunctie,sportfunctie,woonfunctie",2
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",2
+"industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie",2
+"industriefunctie,bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie",2
+"gezondheidszorgfunctie,woonfunctie,overige gebruiksfunctie",2
+"gezondheidszorgfunctie,sportfunctie,bijeenkomstfunctie,kantoorfunctie",2
+"gezondheidszorgfunctie,overige gebruiksfunctie,winkelfunctie",2
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie",2
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",2
+"gezondheidszorgfunctie,onderwijsfunctie,sportfunctie",2
+"gezondheidszorgfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",2
+"gezondheidszorgfunctie,logiesfunctie,sportfunctie",2
+"gezondheidszorgfunctie,kantoorfunctie,woonfunctie,bijeenkomstfunctie",2
+"gezondheidszorgfunctie,kantoorfunctie,winkelfunctie,woonfunctie",2
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",2
+"gezondheidszorgfunctie,industriefunctie,onderwijsfunctie",2
+"gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie",2
+"celfunctie,kantoorfunctie,woonfunctie",2
+"celfunctie,kantoorfunctie,logiesfunctie",2
+"celfunctie,gezondheidszorgfunctie,overige gebruiksfunctie",2
+"celfunctie,gezondheidszorgfunctie",2
+"bijeenkomstfunctie,woonfunctie,industriefunctie,logiesfunctie",2
+"bijeenkomstfunctie,winkelfunctie,logiesfunctie",2
+"bijeenkomstfunctie,sportfunctie,overige gebruiksfunctie",2
+"bijeenkomstfunctie,overige gebruiksfunctie,winkelfunctie,kantoorfunctie",2
+"bijeenkomstfunctie,overige gebruiksfunctie,logiesfunctie",2
+"bijeenkomstfunctie,overige gebruiksfunctie,gezondheidszorgfunctie,kantoorfunctie,industriefunctie",2
+"bijeenkomstfunctie,logiesfunctie,sportfunctie,woonfunctie",2
+"bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",2
+"bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie,sportfunctie",2
+"bijeenkomstfunctie,logiesfunctie,onderwijsfunctie,winkelfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,sportfunctie,woonfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,sportfunctie,industriefunctie",2
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,winkelfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,industriefunctie,logiesfunctie",2
+"bijeenkomstfunctie,kantoorfunctie,gezondheidszorgfunctie",2
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie,woonfunctie",2
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,winkelfunctie",2
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,sportfunctie",2
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,overige gebruiksfunctie",2
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,winkelfunctie",2
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,overige gebruiksfunctie,winkelfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,overige gebruiksfunctie,sportfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,winkelfunctie",2
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie",2
+"bijeenkomstfunctie,celfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie",2
+"woonfunctie,winkelfunctie,gezondheidszorgfunctie",1
+"woonfunctie,winkelfunctie,bijeenkomstfunctie",1
+"woonfunctie,sportfunctie,winkelfunctie",1
+"woonfunctie,overige gebruiksfunctie,logiesfunctie",1
+"woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie,gezondheidszorgfunctie",1
+"woonfunctie,logiesfunctie,gezondheidszorgfunctie",1
+"woonfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"woonfunctie,kantoorfunctie,onderwijsfunctie",1
+"woonfunctie,kantoorfunctie,logiesfunctie",1
+"woonfunctie,industriefunctie,winkelfunctie,kantoorfunctie",1
+"woonfunctie,industriefunctie,sportfunctie",1
+"woonfunctie,industriefunctie,overige gebruiksfunctie",1
+"woonfunctie,industriefunctie,logiesfunctie,bijeenkomstfunctie",1
+"woonfunctie,industriefunctie,bijeenkomstfunctie,winkelfunctie,kantoorfunctie",1
+"woonfunctie,gezondheidszorgfunctie,overige gebruiksfunctie",1
+"woonfunctie,bijeenkomstfunctie,winkelfunctie",1
+"woonfunctie,bijeenkomstfunctie,sportfunctie",1
+"woonfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"woonfunctie,bijeenkomstfunctie,kantoorfunctie,gezondheidszorgfunctie",1
+"woonfunctie,bijeenkomstfunctie,gezondheidszorgfunctie",1
+"winkelfunctie,woonfunctie,sportfunctie",1
+"winkelfunctie,woonfunctie,kantoorfunctie,gezondheidszorgfunctie,bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie",1
+"winkelfunctie,woonfunctie,gezondheidszorgfunctie",1
+"winkelfunctie,sportfunctie,overige gebruiksfunctie",1
+"winkelfunctie,sportfunctie,industriefunctie,kantoorfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"winkelfunctie,sportfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"winkelfunctie,overige gebruiksfunctie,industriefunctie",1
+"winkelfunctie,onderwijsfunctie,woonfunctie",1
+"winkelfunctie,kantoorfunctie,industriefunctie,bijeenkomstfunctie,sportfunctie",1
+"winkelfunctie,kantoorfunctie,industriefunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"winkelfunctie,kantoorfunctie,gezondheidszorgfunctie",1
+"winkelfunctie,kantoorfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"winkelfunctie,kantoorfunctie,bijeenkomstfunctie,logiesfunctie",1
+"winkelfunctie,industriefunctie,sportfunctie,bijeenkomstfunctie",1
+"winkelfunctie,industriefunctie,sportfunctie",1
+"winkelfunctie,industriefunctie,overige gebruiksfunctie,kantoorfunctie",1
+"winkelfunctie,industriefunctie,gezondheidszorgfunctie",1
+"winkelfunctie,gezondheidszorgfunctie,kantoorfunctie",1
+"winkelfunctie,gezondheidszorgfunctie,bijeenkomstfunctie,woonfunctie,kantoorfunctie",1
+"winkelfunctie,bijeenkomstfunctie,sportfunctie",1
+"winkelfunctie,bijeenkomstfunctie,logiesfunctie",1
+"winkelfunctie,bijeenkomstfunctie,kantoorfunctie,sportfunctie",1
+"winkelfunctie,bijeenkomstfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,sportfunctie,overige gebruiksfunctie",1
+"winkelfunctie,bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie",1
+"sportfunctie,winkelfunctie,industriefunctie",1
+"sportfunctie,winkelfunctie,bijeenkomstfunctie,industriefunctie,kantoorfunctie",1
+"sportfunctie,overige gebruiksfunctie,kantoorfunctie",1
+"sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"sportfunctie,onderwijsfunctie,kantoorfunctie",1
+"sportfunctie,onderwijsfunctie,bijeenkomstfunctie",1
+"sportfunctie,kantoorfunctie,winkelfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"sportfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"sportfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"sportfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"sportfunctie,kantoorfunctie,industriefunctie",1
+"sportfunctie,kantoorfunctie,gezondheidszorgfunctie",1
+"sportfunctie,kantoorfunctie,bijeenkomstfunctie,industriefunctie",1
+"sportfunctie,industriefunctie,overige gebruiksfunctie,kantoorfunctie",1
+"sportfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"sportfunctie,bijeenkomstfunctie,industriefunctie,woonfunctie",1
+"sportfunctie,bijeenkomstfunctie,industriefunctie,kantoorfunctie",1
+"sportfunctie,bijeenkomstfunctie,industriefunctie",1
+"overige gebruiksfunctie,woonfunctie,sportfunctie",1
+"overige gebruiksfunctie,sportfunctie,woonfunctie",1
+"overige gebruiksfunctie,onderwijsfunctie,bijeenkomstfunctie,sportfunctie",1
+"overige gebruiksfunctie,logiesfunctie,industriefunctie",1
+"overige gebruiksfunctie,logiesfunctie,bijeenkomstfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,woonfunctie,industriefunctie,winkelfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,woonfunctie,industriefunctie",1
+"overige gebruiksfunctie,kantoorfunctie,winkelfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,sportfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,onderwijsfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,logiesfunctie",1
+"overige gebruiksfunctie,kantoorfunctie,bijeenkomstfunctie",1
+"overige gebruiksfunctie,industriefunctie,woonfunctie",1
+"overige gebruiksfunctie,gezondheidszorgfunctie,kantoorfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie,logiesfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie,kantoorfunctie,sportfunctie,winkelfunctie,industriefunctie,logiesfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,winkelfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,sportfunctie,winkelfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,onderwijsfunctie,kantoorfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,woonfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,winkelfunctie,logiesfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,sportfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,industriefunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,industriefunctie,winkelfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie,winkelfunctie",1
+"overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie,logiesfunctie",1
+"onderwijsfunctie,sportfunctie,winkelfunctie",1
+"onderwijsfunctie,sportfunctie,kantoorfunctie",1
+"onderwijsfunctie,sportfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"onderwijsfunctie,overige gebruiksfunctie,kantoorfunctie,sportfunctie,bijeenkomstfunctie",1
+"onderwijsfunctie,overige gebruiksfunctie,kantoorfunctie,bijeenkomstfunctie",1
+"onderwijsfunctie,overige gebruiksfunctie,kantoorfunctie",1
+"onderwijsfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"onderwijsfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"onderwijsfunctie,kantoorfunctie,woonfunctie",1
+"onderwijsfunctie,gezondheidszorgfunctie,sportfunctie",1
+"onderwijsfunctie,gezondheidszorgfunctie",1
+"onderwijsfunctie,bijeenkomstfunctie,woonfunctie,sportfunctie",1
+"onderwijsfunctie,bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie,sportfunctie",1
+"onderwijsfunctie,bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie",1
+"logiesfunctie,woonfunctie,kantoorfunctie,bijeenkomstfunctie",1
+"logiesfunctie,woonfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"logiesfunctie,winkelfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"logiesfunctie,winkelfunctie,industriefunctie",1
+"logiesfunctie,winkelfunctie,bijeenkomstfunctie",1
+"logiesfunctie,sportfunctie,overige gebruiksfunctie",1
+"logiesfunctie,sportfunctie,bijeenkomstfunctie",1
+"logiesfunctie,overige gebruiksfunctie,bijeenkomstfunctie,woonfunctie",1
+"logiesfunctie,onderwijsfunctie,woonfunctie",1
+"logiesfunctie,onderwijsfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",1
+"logiesfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"logiesfunctie,kantoorfunctie,industriefunctie",1
+"logiesfunctie,industriefunctie,overige gebruiksfunctie,woonfunctie",1
+"logiesfunctie,gezondheidszorgfunctie,bijeenkomstfunctie",1
+"logiesfunctie,bijeenkomstfunctie,woonfunctie,kantoorfunctie",1
+"logiesfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"logiesfunctie,bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"logiesfunctie,bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie",1
+"kantoorfunctie,woonfunctie,winkelfunctie,gezondheidszorgfunctie",1
+"kantoorfunctie,woonfunctie,overige gebruiksfunctie,industriefunctie",1
+"kantoorfunctie,woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,woonfunctie,logiesfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,woonfunctie,logiesfunctie",1
+"kantoorfunctie,woonfunctie,bijeenkomstfunctie,logiesfunctie",1
+"kantoorfunctie,woonfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,winkelfunctie,overige gebruiksfunctie,industriefunctie",1
+"kantoorfunctie,winkelfunctie,bijeenkomstfunctie,industriefunctie,logiesfunctie",1
+"kantoorfunctie,sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"kantoorfunctie,sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,sportfunctie,industriefunctie",1
+"kantoorfunctie,sportfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,winkelfunctie,onderwijsfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,winkelfunctie,bijeenkomstfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,sportfunctie,woonfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,logiesfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,industriefunctie,woonfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie,sportfunctie",1
+"kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie,onderwijsfunctie",1
+"kantoorfunctie,onderwijsfunctie,winkelfunctie,industriefunctie",1
+"kantoorfunctie,onderwijsfunctie,sportfunctie,woonfunctie",1
+"kantoorfunctie,onderwijsfunctie,logiesfunctie",1
+"kantoorfunctie,onderwijsfunctie,industriefunctie",1
+"kantoorfunctie,onderwijsfunctie,bijeenkomstfunctie,sportfunctie",1
+"kantoorfunctie,logiesfunctie,woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"kantoorfunctie,logiesfunctie,winkelfunctie,woonfunctie",1
+"kantoorfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",1
+"kantoorfunctie,logiesfunctie,bijeenkomstfunctie,industriefunctie",1
+"kantoorfunctie,logiesfunctie,bijeenkomstfunctie,gezondheidszorgfunctie",1
+"kantoorfunctie,industriefunctie,onderwijsfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"kantoorfunctie,industriefunctie,onderwijsfunctie",1
+"kantoorfunctie,industriefunctie,logiesfunctie,woonfunctie",1
+"kantoorfunctie,gezondheidszorgfunctie,woonfunctie",1
+"kantoorfunctie,gezondheidszorgfunctie,onderwijsfunctie",1
+"kantoorfunctie,gezondheidszorgfunctie,logiesfunctie,woonfunctie",1
+"kantoorfunctie,gezondheidszorgfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"kantoorfunctie,gezondheidszorgfunctie,bijeenkomstfunctie,logiesfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,overige gebruiksfunctie,onderwijsfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,logiesfunctie,sportfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,logiesfunctie,industriefunctie,winkelfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,industriefunctie,sportfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,industriefunctie,onderwijsfunctie",1
+"kantoorfunctie,bijeenkomstfunctie,celfunctie",1
+"industriefunctie,woonfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"industriefunctie,woonfunctie,gezondheidszorgfunctie",1
+"industriefunctie,woonfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"industriefunctie,winkelfunctie,overige gebruiksfunctie,kantoorfunctie",1
+"industriefunctie,winkelfunctie,kantoorfunctie,bijeenkomstfunctie",1
+"industriefunctie,sportfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"industriefunctie,sportfunctie,kantoorfunctie",1
+"industriefunctie,overige gebruiksfunctie,sportfunctie,woonfunctie",1
+"industriefunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",1
+"industriefunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie",1
+"industriefunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"industriefunctie,onderwijsfunctie,winkelfunctie,woonfunctie",1
+"industriefunctie,onderwijsfunctie,sportfunctie",1
+"industriefunctie,onderwijsfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"industriefunctie,onderwijsfunctie,bijeenkomstfunctie,woonfunctie",1
+"industriefunctie,logiesfunctie,woonfunctie,kantoorfunctie",1
+"industriefunctie,logiesfunctie,woonfunctie,bijeenkomstfunctie",1
+"industriefunctie,logiesfunctie,winkelfunctie,kantoorfunctie",1
+"industriefunctie,logiesfunctie,sportfunctie,woonfunctie",1
+"industriefunctie,logiesfunctie,sportfunctie",1
+"industriefunctie,logiesfunctie,onderwijsfunctie",1
+"industriefunctie,logiesfunctie,kantoorfunctie",1
+"industriefunctie,logiesfunctie,bijeenkomstfunctie,woonfunctie",1
+"industriefunctie,logiesfunctie,bijeenkomstfunctie,kantoorfunctie",1
+"industriefunctie,kantoorfunctie,sportfunctie,winkelfunctie",1
+"industriefunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie",1
+"industriefunctie,kantoorfunctie,onderwijsfunctie,woonfunctie",1
+"industriefunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",1
+"industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",1
+"industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",1
+"industriefunctie,kantoorfunctie,logiesfunctie,woonfunctie",1
+"industriefunctie,kantoorfunctie,logiesfunctie,sportfunctie,winkelfunctie",1
+"industriefunctie,kantoorfunctie,bijeenkomstfunctie,overige gebruiksfunctie",1
+"industriefunctie,celfunctie",1
+"industriefunctie,bijeenkomstfunctie,winkelfunctie,sportfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"industriefunctie,bijeenkomstfunctie,sportfunctie,kantoorfunctie,onderwijsfunctie",1
+"industriefunctie,bijeenkomstfunctie,sportfunctie,kantoorfunctie,logiesfunctie",1
+"industriefunctie,bijeenkomstfunctie,sportfunctie,kantoorfunctie",1
+"industriefunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"industriefunctie,bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",1
+"industriefunctie,bijeenkomstfunctie,logiesfunctie",1
+"industriefunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",1
+"industriefunctie,bijeenkomstfunctie,kantoorfunctie,logiesfunctie",1
+"gezondheidszorgfunctie,woonfunctie,onderwijsfunctie",1
+"gezondheidszorgfunctie,winkelfunctie,bijeenkomstfunctie,industriefunctie,kantoorfunctie",1
+"gezondheidszorgfunctie,sportfunctie,logiesfunctie",1
+"gezondheidszorgfunctie,sportfunctie,bijeenkomstfunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,sportfunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,woonfunctie,celfunctie,onderwijsfunctie,sportfunctie,industriefunctie,winkelfunctie,logiesfunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,sportfunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie,kantoorfunctie,industriefunctie",1
+"gezondheidszorgfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"gezondheidszorgfunctie,onderwijsfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,onderwijsfunctie,sportfunctie,woonfunctie",1
+"gezondheidszorgfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,onderwijsfunctie,overige gebruiksfunctie",1
+"gezondheidszorgfunctie,logiesfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,logiesfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"gezondheidszorgfunctie,logiesfunctie,bijeenkomstfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,woonfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,sportfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,sportfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie,industriefunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,woonfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie,woonfunctie",1
+"gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",1
+"gezondheidszorgfunctie,industriefunctie,overige gebruiksfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,industriefunctie,logiesfunctie,woonfunctie",1
+"gezondheidszorgfunctie,industriefunctie,kantoorfunctie,woonfunctie",1
+"gezondheidszorgfunctie,industriefunctie,kantoorfunctie,logiesfunctie,onderwijsfunctie",1
+"gezondheidszorgfunctie,celfunctie,sportfunctie",1
+"gezondheidszorgfunctie,bijeenkomstfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,bijeenkomstfunctie,onderwijsfunctie,winkelfunctie",1
+"gezondheidszorgfunctie,bijeenkomstfunctie,onderwijsfunctie",1
+"gezondheidszorgfunctie,bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie",1
+"celfunctie,logiesfunctie",1
+"celfunctie,kantoorfunctie,overige gebruiksfunctie,bijeenkomstfunctie",1
+"celfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"celfunctie,industriefunctie,sportfunctie",1
+"bijeenkomstfunctie,woonfunctie,onderwijsfunctie",1
+"bijeenkomstfunctie,woonfunctie,industriefunctie,winkelfunctie",1
+"bijeenkomstfunctie,winkelfunctie,kantoorfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,winkelfunctie,gezondheidszorgfunctie",1
+"bijeenkomstfunctie,sportfunctie,industriefunctie,kantoorfunctie",1
+"bijeenkomstfunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie,sportfunctie",1
+"bijeenkomstfunctie,overige gebruiksfunctie,kantoorfunctie,logiesfunctie",1
+"bijeenkomstfunctie,overige gebruiksfunctie,gezondheidszorgfunctie,kantoorfunctie",1
+"bijeenkomstfunctie,overige gebruiksfunctie,gezondheidszorgfunctie",1
+"bijeenkomstfunctie,onderwijsfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,onderwijsfunctie,overige gebruiksfunctie,woonfunctie",1
+"bijeenkomstfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,logiesfunctie,woonfunctie,industriefunctie",1
+"bijeenkomstfunctie,logiesfunctie,sportfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,logiesfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,logiesfunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,logiesfunctie,onderwijsfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,woonfunctie,industriefunctie",1
+"bijeenkomstfunctie,kantoorfunctie,sportfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,overige gebruiksfunctie,logiesfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,sportfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,onderwijsfunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,logiesfunctie,onderwijsfunctie",1
+"bijeenkomstfunctie,kantoorfunctie,gezondheidszorgfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,industriefunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,industriefunctie,overige gebruiksfunctie,kantoorfunctie",1
+"bijeenkomstfunctie,industriefunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",1
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,logiesfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie,sportfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",1
+"bijeenkomstfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,onderwijsfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,logiesfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,logiesfunctie,overige gebruiksfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,logiesfunctie,onderwijsfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,onderwijsfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,overige gebruiksfunctie,winkelfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,sportfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,woonfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie,sportfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie,sportfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,onderwijsfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,winkelfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie,sportfunctie",1
+"bijeenkomstfunctie,gezondheidszorgfunctie,industriefunctie,kantoorfunctie,logiesfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,celfunctie,sportfunctie,woonfunctie",1
+"bijeenkomstfunctie,celfunctie,kantoorfunctie,winkelfunctie",1
+"bijeenkomstfunctie,celfunctie,kantoorfunctie,onderwijsfunctie,sportfunctie",1
+"bijeenkomstfunctie,celfunctie,industriefunctie,kantoorfunctie,overige gebruiksfunctie",1
+"bijeenkomstfunctie,celfunctie,gezondheidszorgfunctie,woonfunctie",1
+"bijeenkomstfunctie,celfunctie",1

@@ -1,0 +1,138 @@
+// PG-Schema for the BAG x EP-Online x CBS COROP integrated KG
+//
+// Conventions:
+//   - Closed node types - upstream column drift does not silently leak in
+//   - All identifying fields are MANDATORY SINGLETON, so node-keys are explicit
+//   - Provenance lives on edges and on the per-snapshot Snapshot node,
+//     never duplicated on every fact
+//   - Names track the Dutch source columns where sensible, to keep the
+//     mapping spec trivial
+
+
+// ---------- Geography ----------
+
+CREATE NODE TYPE (provinceType: Province {
+    code   STRING,        // CBS province code, e.g. "PV27"
+    naam   STRING
+})
+
+CREATE NODE TYPE (coropType: COROP {
+    code   STRING,        // CBS COROP code, e.g. "CR23"
+    naam   STRING
+})
+
+CREATE NODE TYPE (municipalityType: Municipality {
+    code     STRING,      // CBS gemeentecode, e.g. "GM0363"
+    naam     STRING,
+    inwoners INT OPTIONAL // 2026 vintage from CBS table 86247NED
+})
+
+
+// ---------- Physical building stock (BAG) ----------
+
+CREATE NODE TYPE (pandType: Pand {
+    pand_identificatie STRING,    // 16-digit BAG ID
+    bouwjaar           INT,
+    status             STRING     // see schema/bag_status_enum.md
+})
+
+CREATE NODE TYPE (vboType: Verblijfsobject {
+    vbo_identificatie  STRING,
+    oppervlakte        FLOAT,     // m^2 floor area
+    gebruiksdoel       STRING,    // we filter to "woonfunctie"
+    status             STRING
+})
+
+
+// ---------- Energy performance (EP-Online) ----------
+
+CREATE NODE TYPE (certType: EnergyCertificate {
+    certificate_id            STRING,      // synthetic = sha1(opnamedatum||bagpandid||addr)
+    opnamedatum               DATE,
+    registratiedatum          DATE,
+    geldig_tot                DATE,
+    energieklasse             STRING,      // enum A++++ ... G (woningbouw) or A+++++ ... G
+    gebouwklasse              STRING,      // "W" residential | "U" utility
+    berekeningstype           STRING,
+    op_basis_van_referentie   BOOLEAN,
+    energiebehoefte           FLOAT OPTIONAL,    // EP1, kWh/m^2/yr
+    primaire_fossiele_energie FLOAT OPTIONAL,    // EP2
+    aandeel_hernieuwbare      FLOAT OPTIONAL,    // EP3, %
+    berekende_co2_emissie     FLOAT OPTIONAL,    // kg/m^2/yr
+    berekende_energieverbruik FLOAT OPTIONAL,    // kWh/m^2/yr
+    warmtebehoefte            FLOAT OPTIONAL,
+    thermische_oppervlakte    FLOAT OPTIONAL
+})
+
+
+// ---------- Provenance ----------
+
+CREATE NODE TYPE (snapshotType: Snapshot {
+    source        STRING,      // {"BAG", "EP-Online", "CBS-86247NED"}
+    snapshot_date DATE,
+    version       STRING OPTIONAL
+})
+
+
+// ---------- Pre-aggregated stats (materialized views) ----------
+//
+// Filled by `scripts/aggregate_stats.py` after ingest, so the RQ queries
+// are O(|COROP|) rather than O(|building| * |muni|). Treat as derived -
+// any downstream change to the filters invalidates these and forces a rebuild.
+
+CREATE NODE TYPE (muStatType: MunicipalityStats {
+    code                       STRING,
+    snapshot_date              DATE,
+    avg_bouwjaar               FLOAT,
+    median_bouwjaar            INT,
+    avg_oppervlakte            FLOAT,
+    residential_count          INT,
+    cert_coverage              FLOAT,         // certs / residential_count
+    energieklasse_ordinal_mean FLOAT,         // 1=A++++ to 11=G, NULL if no certs
+    avg_berekende_co2          FLOAT OPTIONAL
+})
+
+CREATE NODE TYPE (corStatType: COROPStats {
+    code                       STRING,
+    snapshot_date              DATE,
+    avg_bouwjaar_mean          FLOAT,         // mean over municipalities
+    avg_bouwjaar_stddev        FLOAT,
+    avg_oppervlakte_mean       FLOAT,
+    avg_oppervlakte_stddev     FLOAT,
+    energieklasse_ordinal_mean FLOAT,
+    energieklasse_ordinal_std  FLOAT
+})
+
+
+// ---------- Edges ----------
+
+CREATE EDGE TYPE (:municipalityType)-[partOf: PART_OF_COROP]->(:coropType)
+CREATE EDGE TYPE (:coropType)-[partOfProvince: PART_OF_PROVINCE]->(:provinceType)
+
+CREATE EDGE TYPE (:pandType)-[locatedIn: LOCATED_IN]->(:municipalityType)
+CREATE EDGE TYPE (:vboType)-[inPand: IN_PAND]->(:pandType)
+
+CREATE EDGE TYPE (:certType)-[forVbo: FOR_VBO]->(:vboType)
+CREATE EDGE TYPE (:certType)-[forPand: FOR_PAND]->(:pandType)
+
+CREATE EDGE TYPE (:muStatType)-[muStatsOf: STATS_OF]->(:municipalityType)
+CREATE EDGE TYPE (:corStatType)-[corStatsOf: STATS_OF]->(:coropType)
+
+CREATE EDGE TYPE (:pandType)-[fromSnap: FROM_SNAPSHOT]->(:snapshotType)
+CREATE EDGE TYPE (:certType)-[certFromSnap: FROM_SNAPSHOT]->(:snapshotType)
+
+
+// ---------- Keys, cardinalities and check constraints ----------
+
+FOR (x: provinceType)     EXCLUSIVE MANDATORY SINGLETON x.code
+FOR (x: coropType)        EXCLUSIVE MANDATORY SINGLETON x.code
+FOR (x: municipalityType) EXCLUSIVE MANDATORY SINGLETON x.code
+FOR (x: pandType)         EXCLUSIVE MANDATORY SINGLETON x.pand_identificatie
+FOR (x: vboType)          EXCLUSIVE MANDATORY SINGLETON x.vbo_identificatie
+FOR (x: certType)         EXCLUSIVE MANDATORY SINGLETON x.certificate_id
+
+FOR (x: pandType) MANDATORY x.bouwjaar >= 1000 AND x.bouwjaar <= 2100
+FOR (x: vboType)  MANDATORY x.oppervlakte > 0 AND x.oppervlakte < 100000
+FOR (x: certType) MANDATORY x.energieklasse IN
+    {"A+++++", "A++++", "A+++", "A++", "A+", "A", "B", "C", "D", "E", "F", "G"}
+FOR (x: certType) MANDATORY x.gebouwklasse IN {"W", "U"}

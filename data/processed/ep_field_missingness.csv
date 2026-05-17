@@ -1,0 +1,17 @@
+field,present,missing,missing_pct
+BAGPandIDs,2910539,3231980,52.62
+BAGVerblijfsobjectID,5703907,438612,7.14
+BAGLigplaatsID,1458,6141061,99.98
+BAGStandplaatsID,2219,6140300,99.96
+Postcode,5707584,434935,7.08
+Energieklasse,6086282,56237,0.92
+Gebouwklasse,6142519,0,0.0
+Berekeningstype,6142519,0,0.0
+Energiebehoefte,3348760,2793759,45.48
+PrimaireFossieleEnergie,3348760,2793759,45.48
+AandeelHernieuwbareEnergie,3348760,2793759,45.48
+BerekendeCO2Emissie,6142519,0,0.0
+BerekendeEnergieverbruik,6142519,0,0.0
+Bouwjaar,6142519,0,0.0
+GebruiksoppervlakteThermischeZone,3348760,2793759,45.48
+EnergieIndex,1376041,4766478,77.6

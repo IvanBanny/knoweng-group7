@@ -1,0 +1,343 @@
+gem_code,gem_naam,corop_code,corop_naam,prov_code,prov_naam,inwoners
+GM1680,Aa en Hunze,CR07,Noord-Drenthe,PV22,Drenthe,26057
+GM0358,Aalsmeer,CR23,Groot-Amsterdam,PV27,Noord-Holland,33453
+GM0197,Aalten,CR14,Achterhoek,PV25,Gelderland,27603
+GM0059,Achtkarspelen,CR04,Noord-Friesland,PV21,Fryslân,28253
+GM0482,Alblasserdam,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,20239
+GM0613,Albrandswaard,CR29,Groot-Rijnmond,PV28,Zuid-Holland,26560
+GM0361,Alkmaar,CR19,Alkmaar en omgeving,PV27,Noord-Holland,113170
+GM0141,Almelo,CR12,Twente,PV23,Overijssel,75158
+GM0034,Almere,CR40,Flevoland,PV24,Flevoland,232650
+GM0484,Alphen aan den Rijn,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,117278
+GM1723,Alphen-Chaam,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,10489
+GM1959,Altena,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,58957
+GM0060,Ameland,CR04,Noord-Friesland,PV21,Fryslân,3822
+GM0307,Amersfoort,CR17,Utrecht,PV26,Utrecht,163766
+GM0362,Amstelveen,CR23,Groot-Amsterdam,PV27,Noord-Holland,95836
+GM0363,Amsterdam,CR23,Groot-Amsterdam,PV27,Noord-Holland,942504
+GM0200,Apeldoorn,CR13,Veluwe,PV25,Gelderland,169222
+GM0202,Arnhem,CR15,Arnhem/Nijmegen,PV25,Gelderland,172002
+GM0106,Assen,CR07,Noord-Drenthe,PV22,Drenthe,70765
+GM0743,Asten,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,17493
+GM0744,Baarle-Nassau,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,7254
+GM0308,Baarn,CR17,Utrecht,PV26,Utrecht,25442
+GM0489,Barendrecht,CR29,Groot-Rijnmond,PV28,Zuid-Holland,48678
+GM0203,Barneveld,CR13,Veluwe,PV25,Gelderland,63927
+GM0888,Beek (L.),CR39,Zuid-Limburg,PV31,Limburg,16143
+GM1954,Beekdaelen,CR39,Zuid-Limburg,PV31,Limburg,35915
+GM0889,Beesel,CR37,Noord-Limburg,PV31,Limburg,13569
+GM1945,Berg en Dal,CR15,Arnhem/Nijmegen,PV25,Gelderland,35706
+GM1724,Bergeijk,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,19440
+GM0893,Bergen (L.),CR37,Noord-Limburg,PV31,Limburg,13038
+GM0373,Bergen (NH.),CR19,Alkmaar en omgeving,PV27,Noord-Holland,29654
+GM0748,Bergen op Zoom,CR33,West-Noord-Brabant,PV30,Noord-Brabant,70693
+GM1859,Berkelland,CR14,Achterhoek,PV25,Gelderland,43990
+GM1721,Bernheze,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,32943
+GM0753,Best,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,31694
+GM0209,Beuningen,CR15,Arnhem/Nijmegen,PV25,Gelderland,26871
+GM0375,Beverwijk,CR20,IJmond,PV27,Noord-Holland,43063
+GM0310,De Bilt,CR17,Utrecht,PV26,Utrecht,43673
+GM1728,Bladel,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,21046
+GM0376,Blaricum,CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,12934
+GM0377,Bloemendaal,CR21,Agglomeratie Haarlem,PV27,Noord-Holland,23558
+GM1901,Bodegraven-Reeuwijk,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,37292
+GM0755,Boekel,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,11685
+GM1681,Borger-Odoorn,CR08,Zuidoost-Drenthe,PV22,Drenthe,26161
+GM0147,Borne,CR12,Twente,PV23,Overijssel,25042
+GM0654,Borsele,CR32,Overig Zeeland,PV29,Zeeland,23185
+GM0757,Boxtel,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,34314
+GM0758,Breda,CR33,West-Noord-Brabant,PV30,Noord-Brabant,190171
+GM1876,Bronckhorst,CR14,Achterhoek,PV25,Gelderland,35981
+GM0213,Brummen,CR14,Achterhoek,PV25,Gelderland,21561
+GM0899,Brunssum,CR39,Zuid-Limburg,PV31,Limburg,27481
+GM0312,Bunnik,CR17,Utrecht,PV26,Utrecht,16402
+GM0313,Bunschoten,CR17,Utrecht,PV26,Utrecht,22899
+GM0214,Buren,CR16,Zuidwest-Gelderland,PV25,Gelderland,28096
+GM0502,Capelle aan den IJssel,CR29,Groot-Rijnmond,PV28,Zuid-Holland,69644
+GM0383,Castricum,CR20,IJmond,PV27,Noord-Holland,37075
+GM0109,Coevorden,CR08,Zuidoost-Drenthe,PV22,Drenthe,35726
+GM1706,Cranendonck,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,21025
+GM0216,Culemborg,CR16,Zuidwest-Gelderland,PV25,Gelderland,30409
+GM0148,Dalfsen,CR10,Noord-Overijssel,PV23,Overijssel,30268
+GM1891,Dantumadiel,CR04,Noord-Friesland,PV21,Fryslân,19241
+GM0503,Delft,CR27,Delft en Westland,PV28,Zuid-Holland,110044
+GM0762,Deurne,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,33597
+GM0150,Deventer,CR11,Zuidwest-Overijssel,PV23,Overijssel,105130
+GM0384,Diemen,CR23,Groot-Amsterdam,PV27,Noord-Holland,33284
+GM1980,Dijk en Waard,CR19,Alkmaar en omgeving,PV27,Noord-Holland,91431
+GM1774,Dinkelland,CR12,Twente,PV23,Overijssel,26969
+GM0221,Doesburg,CR15,Arnhem/Nijmegen,PV25,Gelderland,11172
+GM0222,Doetinchem,CR14,Achterhoek,PV25,Gelderland,60473
+GM0766,Dongen,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,27607
+GM0505,Dordrecht,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,122933
+GM0498,Drechterland,CR18,Kop van Noord-Holland,PV27,Noord-Holland,20553
+GM1719,Drimmelen,CR33,West-Noord-Brabant,PV30,Noord-Brabant,28399
+GM0303,Dronten,CR40,Flevoland,PV24,Flevoland,45436
+GM0225,Druten,CR15,Arnhem/Nijmegen,PV25,Gelderland,20015
+GM0226,Duiven,CR15,Arnhem/Nijmegen,PV25,Gelderland,24856
+GM1711,Echt-Susteren,CR38,Midden-Limburg,PV31,Limburg,32394
+GM0385,Edam-Volendam,CR23,Groot-Amsterdam,PV27,Noord-Holland,37124
+GM0228,Ede,CR13,Veluwe,PV25,Gelderland,125303
+GM0317,Eemnes,CR17,Utrecht,PV26,Utrecht,10063
+GM1979,Eemsdelta,CR02,Delfzijl en omgeving,PV20,Groningen,44841
+GM0770,Eersel,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,20539
+GM1903,Eijsden-Margraten,CR39,Zuid-Limburg,PV31,Limburg,26346
+GM0772,Eindhoven,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,249873
+GM0230,Elburg,CR13,Veluwe,PV25,Gelderland,24039
+GM0114,Emmen,CR08,Zuidoost-Drenthe,PV22,Drenthe,109838
+GM0388,Enkhuizen,CR18,Kop van Noord-Holland,PV27,Noord-Holland,18738
+GM0153,Enschede,CR12,Twente,PV23,Overijssel,162671
+GM0232,Epe,CR13,Veluwe,PV25,Gelderland,33781
+GM0233,Ermelo,CR13,Veluwe,PV25,Gelderland,28191
+GM0777,Etten-Leur,CR33,West-Noord-Brabant,PV30,Noord-Brabant,46109
+GM1940,De Fryske Marren,CR05,Zuidwest-Friesland,PV21,Fryslân,52253
+GM0779,Geertruidenberg,CR33,West-Noord-Brabant,PV30,Noord-Brabant,21914
+GM1771,Geldrop-Mierlo,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,40683
+GM1652,Gemert-Bakel,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,31812
+GM0907,Gennep,CR37,Noord-Limburg,PV31,Limburg,17957
+GM0784,Gilze en Rijen,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,28361
+GM1924,Goeree-Overflakkee,CR29,Groot-Rijnmond,PV28,Zuid-Holland,52775
+GM0664,Goes,CR32,Overig Zeeland,PV29,Zeeland,40399
+GM0785,Goirle,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,24891
+GM1942,Gooise Meren,CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,61213
+GM0512,Gorinchem,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,39046
+GM0513,Gouda,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,77803
+GM0518,'s-Gravenhage,CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,569076
+GM0014,Groningen,CR03,Overig Groningen,PV20,Groningen,244829
+GM1729,Gulpen-Wittem,CR39,Zuid-Limburg,PV31,Limburg,13944
+GM0158,Haaksbergen,CR12,Twente,PV23,Overijssel,24313
+GM0392,Haarlem,CR21,Agglomeratie Haarlem,PV27,Noord-Holland,168946
+GM0394,Haarlemmermeer,CR23,Groot-Amsterdam,PV27,Noord-Holland,166996
+GM1655,Halderberge,CR33,West-Noord-Brabant,PV30,Noord-Brabant,31477
+GM0160,Hardenberg,CR10,Noord-Overijssel,PV23,Overijssel,64120
+GM0243,Harderwijk,CR13,Veluwe,PV25,Gelderland,50661
+GM0523,Hardinxveld-Giessendam,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,19400
+GM0072,Harlingen,CR04,Noord-Friesland,PV21,Fryslân,16270
+GM0244,Hattem,CR13,Veluwe,PV25,Gelderland,12822
+GM0396,Heemskerk,CR20,IJmond,PV27,Noord-Holland,39532
+GM0397,Heemstede,CR21,Agglomeratie Haarlem,PV27,Noord-Holland,27557
+GM0246,Heerde,CR13,Veluwe,PV25,Gelderland,19325
+GM0074,Heerenveen,CR06,Zuidoost-Friesland,PV21,Fryslân,51961
+GM0917,Heerlen,CR39,Zuid-Limburg,PV31,Limburg,87754
+GM1658,Heeze-Leende,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,17271
+GM0399,Heiloo,CR19,Alkmaar en omgeving,PV27,Noord-Holland,24612
+GM0400,Den Helder,CR18,Kop van Noord-Holland,PV27,Noord-Holland,56665
+GM0163,Hellendoorn,CR12,Twente,PV23,Overijssel,36351
+GM0794,Helmond,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,96842
+GM0531,Hendrik-Ido-Ambacht,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,33107
+GM0164,Hengelo (O.),CR12,Twente,PV23,Overijssel,84038
+GM0796,'s-Hertogenbosch,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,162272
+GM0252,Heumen,CR15,Arnhem/Nijmegen,PV25,Gelderland,16977
+GM0797,Heusden,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,46687
+GM0534,Hillegom,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,23083
+GM0798,Hilvarenbeek,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,16313
+GM0402,Hilversum,CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,94601
+GM1963,Hoeksche Waard,CR29,Groot-Rijnmond,PV28,Zuid-Holland,91448
+GM1735,Hof van Twente,CR12,Twente,PV23,Overijssel,35773
+GM1966,Het Hogeland,CR03,Overig Groningen,PV20,Groningen,48074
+GM1911,Hollands Kroon,CR18,Kop van Noord-Holland,PV27,Noord-Holland,50619
+GM0118,Hoogeveen,CR09,Zuidwest-Drenthe,PV22,Drenthe,56773
+GM0405,Hoorn,CR18,Kop van Noord-Holland,PV27,Noord-Holland,76211
+GM1507,Horst aan de Maas,CR37,Noord-Limburg,PV31,Limburg,44805
+GM0321,Houten,CR17,Utrecht,PV26,Utrecht,50950
+GM0406,Huizen,CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,41283
+GM0677,Hulst,CR31,Zeeuwsch-Vlaanderen,PV29,Zeeland,27375
+GM0353,IJsselstein,CR17,Utrecht,PV26,Utrecht,33171
+GM1884,Kaag en Braassem,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,29472
+GM0166,Kampen,CR10,Noord-Overijssel,PV23,Overijssel,56841
+GM0678,Kapelle,CR32,Overig Zeeland,PV29,Zeeland,13156
+GM0537,Katwijk,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,67154
+GM0928,Kerkrade,CR39,Zuid-Limburg,PV31,Limburg,45823
+GM1598,Koggenland,CR18,Kop van Noord-Holland,PV27,Noord-Holland,24209
+GM0542,Krimpen aan den IJssel,CR29,Groot-Rijnmond,PV28,Zuid-Holland,29869
+GM1931,Krimpenerwaard,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,57894
+GM1659,Laarbeek,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,23543
+GM1982,Land van Cuijk,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,93661
+GM0882,Landgraaf,CR39,Zuid-Limburg,PV31,Limburg,36838
+GM0415,Landsmeer,CR23,Groot-Amsterdam,PV27,Noord-Holland,11684
+GM1621,Lansingerland,CR29,Groot-Rijnmond,PV28,Zuid-Holland,66613
+GM0417,Laren (NH.),CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,11545
+GM0080,Leeuwarden,CR04,Noord-Friesland,PV21,Fryslân,130179
+GM0546,Leiden,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,130302
+GM0547,Leiderdorp,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,27946
+GM1916,Leidschendam-Voorburg,CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,78915
+GM0995,Lelystad,CR40,Flevoland,PV24,Flevoland,85758
+GM1640,Leudal,CR38,Midden-Limburg,PV31,Limburg,36110
+GM0327,Leusden,CR17,Utrecht,PV26,Utrecht,32288
+GM1705,Lingewaard,CR15,Arnhem/Nijmegen,PV25,Gelderland,47804
+GM0553,Lisse,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,23843
+GM0262,Lochem,CR14,Achterhoek,PV25,Gelderland,34213
+GM0809,Loon op Zand,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,24112
+GM0331,Lopik,CR17,Utrecht,PV26,Utrecht,14796
+GM0168,Losser,CR12,Twente,PV23,Overijssel,23465
+GM0263,Maasdriel,CR16,Zuidwest-Gelderland,PV25,Gelderland,26225
+GM1641,Maasgouw,CR38,Midden-Limburg,PV31,Limburg,24381
+GM1991,Maashorst,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,60060
+GM0556,Maassluis,CR29,Groot-Rijnmond,PV28,Zuid-Holland,37136
+GM0935,Maastricht,CR39,Zuid-Limburg,PV31,Limburg,126017
+GM0420,Medemblik,CR18,Kop van Noord-Holland,PV27,Noord-Holland,46328
+GM0938,Meerssen,CR39,Zuid-Limburg,PV31,Limburg,18453
+GM1948,Meierijstad,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,85249
+GM0119,Meppel,CR09,Zuidwest-Drenthe,PV22,Drenthe,36607
+GM0687,Middelburg (Z.),CR32,Overig Zeeland,PV29,Zeeland,50438
+GM1842,Midden-Delfland,CR27,Delft en Westland,PV28,Zuid-Holland,19359
+GM1731,Midden-Drenthe,CR07,Noord-Drenthe,PV22,Drenthe,34404
+GM1952,Midden-Groningen,CR03,Overig Groningen,PV20,Groningen,61350
+GM1709,Moerdijk,CR33,West-Noord-Brabant,PV30,Noord-Brabant,38470
+GM1978,Molenlanden,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,45618
+GM1955,Montferland,CR14,Achterhoek,PV25,Gelderland,37008
+GM0335,Montfoort,CR17,Utrecht,PV26,Utrecht,13793
+GM0944,Mook en Middelaar,CR37,Noord-Limburg,PV31,Limburg,8190
+GM1740,Neder-Betuwe,CR16,Zuidwest-Gelderland,PV25,Gelderland,25920
+GM0946,Nederweert,CR38,Midden-Limburg,PV31,Limburg,17537
+GM0356,Nieuwegein,CR17,Utrecht,PV26,Utrecht,68299
+GM0569,Nieuwkoop,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,29719
+GM0267,Nijkerk,CR13,Veluwe,PV25,Gelderland,46276
+GM0268,Nijmegen,CR15,Arnhem/Nijmegen,PV25,Gelderland,189850
+GM1930,Nissewaard,CR29,Groot-Rijnmond,PV28,Zuid-Holland,89111
+GM1970,Noardeast-Fryslân,CR04,Noord-Friesland,PV21,Fryslân,45933
+GM1695,Noord-Beveland,CR32,Overig Zeeland,PV29,Zeeland,8071
+GM1699,Noordenveld,CR07,Noord-Drenthe,PV22,Drenthe,31737
+GM0171,Noordoostpolder,CR40,Flevoland,PV24,Flevoland,51997
+GM0575,Noordwijk,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,46453
+GM0820,"Nuenen, Gerwen en Nederwetten",CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,24467
+GM0302,Nunspeet,CR13,Veluwe,PV25,Gelderland,29686
+GM0579,Oegstgeest,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,26096
+GM0823,Oirschot,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,19795
+GM0824,Oisterwijk,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,33347
+GM1895,Oldambt,CR01,Oost-Groningen,PV20,Groningen,39734
+GM0269,Oldebroek,CR13,Veluwe,PV25,Gelderland,24529
+GM0173,Oldenzaal,CR12,Twente,PV23,Overijssel,32029
+GM1773,Olst-Wijhe,CR11,Zuidwest-Overijssel,PV23,Overijssel,19078
+GM0175,Ommen,CR10,Noord-Overijssel,PV23,Overijssel,19368
+GM1586,Oost Gelre,CR14,Achterhoek,PV25,Gelderland,29876
+GM0826,Oosterhout,CR33,West-Noord-Brabant,PV30,Noord-Brabant,58739
+GM0085,Ooststellingwerf,CR06,Zuidoost-Friesland,PV21,Fryslân,25900
+GM0431,Oostzaan,CR23,Groot-Amsterdam,PV27,Noord-Holland,9776
+GM0432,Opmeer,CR18,Kop van Noord-Holland,PV27,Noord-Holland,12668
+GM0086,Opsterland,CR06,Zuidoost-Friesland,PV21,Fryslân,30073
+GM0828,Oss,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,95540
+GM1509,Oude IJsselstreek,CR14,Achterhoek,PV25,Gelderland,39602
+GM0437,Ouder-Amstel,CR23,Groot-Amsterdam,PV27,Noord-Holland,14529
+GM0589,Oudewater,CR17,Utrecht,PV26,Utrecht,10512
+GM1734,Overbetuwe,CR15,Arnhem/Nijmegen,PV25,Gelderland,49259
+GM0590,Papendrecht,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,32258
+GM1894,Peel en Maas,CR37,Noord-Limburg,PV31,Limburg,45819
+GM0765,Pekela,CR01,Oost-Groningen,PV20,Groningen,12565
+GM1926,Pijnacker-Nootdorp,CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,58749
+GM0439,Purmerend,CR23,Groot-Amsterdam,PV27,Noord-Holland,96177
+GM0273,Putten,CR13,Veluwe,PV25,Gelderland,25169
+GM0177,Raalte,CR11,Zuidwest-Overijssel,PV23,Overijssel,39090
+GM0703,Reimerswaal,CR32,Overig Zeeland,PV29,Zeeland,23393
+GM0274,Renkum,CR15,Arnhem/Nijmegen,PV25,Gelderland,31355
+GM0339,Renswoude,CR17,Utrecht,PV26,Utrecht,5905
+GM1667,Reusel-De Mierden,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,13726
+GM0275,Rheden,CR15,Arnhem/Nijmegen,PV25,Gelderland,43848
+GM0340,Rhenen,CR17,Utrecht,PV26,Utrecht,20457
+GM0597,Ridderkerk,CR29,Groot-Rijnmond,PV28,Zuid-Holland,48070
+GM1742,Rijssen-Holten,CR12,Twente,PV23,Overijssel,39270
+GM0603,Rijswijk (ZH.),CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,61874
+GM1669,Roerdalen,CR38,Midden-Limburg,PV31,Limburg,20987
+GM0957,Roermond,CR38,Midden-Limburg,PV31,Limburg,61439
+GM0736,De Ronde Venen,CR17,Utrecht,PV26,Utrecht,45739
+GM1674,Roosendaal,CR33,West-Noord-Brabant,PV30,Noord-Brabant,78171
+GM0599,Rotterdam,CR29,Groot-Rijnmond,PV28,Zuid-Holland,674485
+GM0277,Rozendaal,CR15,Arnhem/Nijmegen,PV25,Gelderland,1836
+GM0840,Rucphen,CR33,West-Noord-Brabant,PV30,Noord-Brabant,23984
+GM0441,Schagen,CR18,Kop van Noord-Holland,PV27,Noord-Holland,48772
+GM0279,Scherpenzeel,CR13,Veluwe,PV25,Gelderland,10674
+GM0606,Schiedam,CR29,Groot-Rijnmond,PV28,Zuid-Holland,82055
+GM0088,Schiermonnikoog,CR04,Noord-Friesland,PV21,Fryslân,971
+GM1676,Schouwen-Duiveland,CR32,Overig Zeeland,PV29,Zeeland,34398
+GM0965,Simpelveld,CR39,Zuid-Limburg,PV31,Limburg,10462
+GM0845,Sint-Michielsgestel,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,30191
+GM1883,Sittard-Geleen,CR39,Zuid-Limburg,PV31,Limburg,92428
+GM0610,Sliedrecht,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,26516
+GM1714,Sluis,CR31,Zeeuwsch-Vlaanderen,PV29,Zeeland,23191
+GM0090,Smallingerland,CR06,Zuidoost-Friesland,PV21,Fryslân,57195
+GM0342,Soest,CR17,Utrecht,PV26,Utrecht,47853
+GM0847,Someren,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,20455
+GM0848,Son en Breugel,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,18140
+GM0037,Stadskanaal,CR01,Oost-Groningen,PV20,Groningen,32110
+GM0180,Staphorst,CR10,Noord-Overijssel,PV23,Overijssel,18220
+GM0532,Stede Broec,CR18,Kop van Noord-Holland,PV27,Noord-Holland,22435
+GM0851,Steenbergen,CR33,West-Noord-Brabant,PV30,Noord-Brabant,24588
+GM1708,Steenwijkerland,CR10,Noord-Overijssel,PV23,Overijssel,45925
+GM0971,Stein (L.),CR39,Zuid-Limburg,PV31,Limburg,24691
+GM1904,Stichtse Vecht,CR17,Utrecht,PV26,Utrecht,66193
+GM1900,Súdwest-Fryslân,CR05,Zuidwest-Friesland,PV21,Fryslân,90514
+GM0715,Terneuzen,CR31,Zeeuwsch-Vlaanderen,PV29,Zeeland,55942
+GM0093,Terschelling,CR04,Noord-Friesland,PV21,Fryslân,4834
+GM0448,Texel,CR18,Kop van Noord-Holland,PV27,Noord-Holland,13946
+GM1525,Teylingen,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,38744
+GM0716,Tholen,CR32,Overig Zeeland,PV29,Zeeland,27032
+GM0281,Tiel,CR16,Zuidwest-Gelderland,PV25,Gelderland,42493
+GM0855,Tilburg,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,230757
+GM0183,Tubbergen,CR12,Twente,PV23,Overijssel,21601
+GM1700,Twenterand,CR12,Twente,PV23,Overijssel,34234
+GM1730,Tynaarlo,CR07,Noord-Drenthe,PV22,Drenthe,35118
+GM0737,Tytsjerksteradiel,CR04,Noord-Friesland,PV21,Fryslân,32892
+GM0450,Uitgeest,CR20,IJmond,PV27,Noord-Holland,13491
+GM0451,Uithoorn,CR23,Groot-Amsterdam,PV27,Noord-Holland,32215
+GM0184,Urk,CR40,Flevoland,PV24,Flevoland,22429
+GM0344,Utrecht,CR17,Utrecht,PV26,Utrecht,378278
+GM1581,Utrechtse Heuvelrug,CR17,Utrecht,PV26,Utrecht,51104
+GM0981,Vaals,CR39,Zuid-Limburg,PV31,Limburg,10114
+GM0994,Valkenburg aan de Geul,CR39,Zuid-Limburg,PV31,Limburg,16490
+GM0858,Valkenswaard,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,31912
+GM0047,Veendam,CR01,Oost-Groningen,PV20,Groningen,27826
+GM0345,Veenendaal,CR17,Utrecht,PV26,Utrecht,70799
+GM0717,Veere,CR32,Overig Zeeland,PV29,Zeeland,22041
+GM0861,Veldhoven,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,47902
+GM0453,Velsen,CR20,IJmond,PV27,Noord-Holland,70368
+GM0983,Venlo,CR37,Noord-Limburg,PV31,Limburg,104201
+GM0984,Venray,CR37,Noord-Limburg,PV31,Limburg,45104
+GM1961,Vijfheerenlanden,CR17,Utrecht,PV26,Utrecht,63261
+GM0622,Vlaardingen,CR29,Groot-Rijnmond,PV28,Zuid-Holland,77462
+GM0096,Vlieland,CR04,Noord-Friesland,PV21,Fryslân,1204
+GM0718,Vlissingen,CR32,Overig Zeeland,PV29,Zeeland,45893
+GM0986,Voerendaal,CR39,Zuid-Limburg,PV31,Limburg,12435
+GM1992,Voorne aan Zee,CR29,Groot-Rijnmond,PV28,Zuid-Holland,75000
+GM0626,Voorschoten,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,25978
+GM0285,Voorst,CR13,Veluwe,PV25,Gelderland,25567
+GM0865,Vught,CR35,Noordoost-Noord-Brabant,PV30,Noord-Brabant,33200
+GM1949,Waadhoeke,CR04,Noord-Friesland,PV21,Fryslân,47164
+GM0866,Waalre,CR36,Zuidoost-Noord-Brabant,PV30,Noord-Brabant,17862
+GM0867,Waalwijk,CR34,Midden-Noord-Brabant,PV30,Noord-Brabant,51638
+GM0627,Waddinxveen,CR28,Oost-Zuid-Holland,PV28,Zuid-Holland,35525
+GM0289,Wageningen,CR13,Veluwe,PV25,Gelderland,42784
+GM0629,Wassenaar,CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,27975
+GM0852,Waterland,CR23,Groot-Amsterdam,PV27,Noord-Holland,17728
+GM0988,Weert,CR38,Midden-Limburg,PV31,Limburg,51497
+GM1960,West Betuwe,CR16,Zuidwest-Gelderland,PV25,Gelderland,53441
+GM0668,West Maas en Waal,CR16,Zuidwest-Gelderland,PV25,Gelderland,20838
+GM1969,Westerkwartier,CR03,Overig Groningen,PV20,Groningen,65065
+GM1701,Westerveld,CR09,Zuidwest-Drenthe,PV22,Drenthe,20042
+GM0293,Westervoort,CR15,Arnhem/Nijmegen,PV25,Gelderland,15250
+GM1950,Westerwolde,CR01,Oost-Groningen,PV20,Groningen,25136
+GM1783,Westland,CR27,Delft en Westland,PV28,Zuid-Holland,118795
+GM0098,Weststellingwerf,CR06,Zuidoost-Friesland,PV21,Fryslân,26617
+GM0189,Wierden,CR12,Twente,PV23,Overijssel,25535
+GM0296,Wijchen,CR15,Arnhem/Nijmegen,PV25,Gelderland,42104
+GM1696,Wijdemeren,CR24,Het Gooi en Vechtstreek,PV27,Noord-Holland,24672
+GM0352,Wijk bij Duurstede,CR17,Utrecht,PV26,Utrecht,23712
+GM0294,Winterswijk,CR14,Achterhoek,PV25,Gelderland,29298
+GM0873,Woensdrecht,CR33,West-Noord-Brabant,PV30,Noord-Brabant,22305
+GM0632,Woerden,CR17,Utrecht,PV26,Utrecht,54208
+GM1690,De Wolden,CR09,Zuidwest-Drenthe,PV22,Drenthe,24826
+GM0880,Wormerland,CR22,Zaanstreek,PV27,Noord-Holland,16328
+GM0351,Woudenberg,CR17,Utrecht,PV26,Utrecht,15103
+GM0479,Zaanstad,CR22,Zaanstreek,PV27,Noord-Holland,165235
+GM0297,Zaltbommel,CR16,Zuidwest-Gelderland,PV25,Gelderland,30677
+GM0473,Zandvoort,CR21,Agglomeratie Haarlem,PV27,Noord-Holland,17326
+GM0050,Zeewolde,CR40,Flevoland,PV24,Flevoland,24610
+GM0355,Zeist,CR17,Utrecht,PV26,Utrecht,66656
+GM0299,Zevenaar,CR15,Arnhem/Nijmegen,PV25,Gelderland,45570
+GM0637,Zoetermeer,CR26,Agglomeratie 's-Gravenhage,PV28,Zuid-Holland,130850
+GM0638,Zoeterwoude,CR25,Agglomeratie Leiden en Bollenstreek,PV28,Zuid-Holland,10357
+GM1892,Zuidplas,CR29,Groot-Rijnmond,PV28,Zuid-Holland,49294
+GM0879,Zundert,CR33,West-Noord-Brabant,PV30,Noord-Brabant,23088
+GM0301,Zutphen,CR14,Achterhoek,PV25,Gelderland,49290
+GM1896,Zwartewaterland,CR10,Noord-Overijssel,PV23,Overijssel,23737
+GM0642,Zwijndrecht,CR30,Zuidoost-Zuid-Holland,PV28,Zuid-Holland,44816
+GM0193,Zwolle,CR10,Noord-Overijssel,PV23,Overijssel,134143

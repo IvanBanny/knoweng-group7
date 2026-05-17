@@ -1,0 +1,40 @@
+corop_code,corop_naam,n_municipalities,mean_avg_bouwjaar,stddev_avg_bouwjaar,range_avg_bouwjaar,mean_avg_oppervlakte,stddev_avg_oppervlakte,range_avg_oppervlakte
+CR26,Agglomeratie 's-Gravenhage,6,1972.84,13.89,32.43,115.6,22.73,60.52
+CR24,Het Gooi en Vechtstreek,6,1965.41,10.13,22.78,134.01,24.06,61.51
+CR29,Groot-Rijnmond,15,1978.25,8.58,27.96,113.59,14.16,40.64
+CR19,Alkmaar en omgeving,4,1975.97,8.2,19.35,120.49,11.92,28.36
+CR23,Groot-Amsterdam,12,1979.05,7.73,27.14,113.36,15.64,53.83
+CR15,Arnhem/Nijmegen,16,1975.93,7.66,25.09,132.35,20.43,91.47
+CR17,Utrecht,26,1977.22,7.47,29.45,124.28,11.48,55.95
+CR27,Delft en Westland,3,1977.71,7.03,13.11,114.51,24.34,46.52
+CR40,Flevoland,6,1991.24,6.72,17.8,126.6,8.18,21.92
+CR20,IJmond,5,1974.87,6.18,16.36,112.59,11.21,25.77
+CR04,Noord-Friesland,11,1966.17,5.7,18.11,135.46,15.69,43.91
+CR28,Oost-Zuid-Holland,6,1977.07,5.47,14.1,122.1,12.99,36.1
+CR30,Zuidoost-Zuid-Holland,9,1975.5,5.45,18.66,113.21,10.56,33.35
+CR13,Veluwe,16,1977.47,5.13,16.76,128.8,10.24,40.78
+CR07,Noord-Drenthe,5,1974.16,5.04,13.77,149.94,19.71,54.37
+CR14,Achterhoek,11,1970.36,4.95,17.6,143.43,13.71,42.57
+CR09,Zuidwest-Drenthe,4,1972.87,4.91,9.49,149.36,33.08,63.12
+CR21,Agglomeratie Haarlem,4,1957.93,4.87,11.47,124.18,29.26,65.61
+CR11,Zuidwest-Overijssel,3,1973.7,4.85,8.55,134.71,19.18,35.68
+CR18,Kop van Noord-Holland,11,1974.65,4.59,14.45,130.42,15.85,43.39
+CR25,Agglomeratie Leiden en Bollenstreek,11,1977.55,4.48,17.31,116.72,10.39,37.59
+CR03,Overig Groningen,4,1967.78,4.46,10.71,141.45,31.17,67.1
+CR08,Zuidoost-Drenthe,3,1971.78,4.41,8.77,141.83,9.99,19.92
+CR05,Zuidwest-Friesland,2,1968.86,4.41,6.24,148.01,2.09,2.95
+CR33,West-Noord-Brabant,13,1976.62,3.87,13.06,133.03,11.91,38.78
+CR12,Twente,14,1976.69,3.75,11.06,141.81,18.33,62.68
+CR35,Noordoost-Noord-Brabant,11,1979.34,3.46,12.37,145.06,14.34,52.94
+CR38,Midden-Limburg,7,1973.86,3.33,9.27,155.24,16.38,46.72
+CR06,Zuidoost-Friesland,5,1973.19,3.29,8.06,139.58,13.14,31.65
+CR16,Zuidwest-Gelderland,8,1975.93,3.24,9.28,142.29,17.18,46.07
+CR31,Zeeuwsch-Vlaanderen,3,1968.08,3.23,5.99,134.55,9.21,18.27
+CR37,Noord-Limburg,8,1976.35,3.18,9.09,149.24,10.87,32.78
+CR10,Noord-Overijssel,8,1975.76,3.08,8.31,147.52,27.9,96.06
+CR32,Overig Zeeland,10,1970.37,3.05,8.49,127.88,12.4,40.3
+CR36,Zuidoost-Noord-Brabant,21,1980.21,2.64,10.39,149.99,17.03,68.63
+CR22,Zaanstreek,2,1975.11,2.52,3.57,109.19,10.95,15.49
+CR39,Zuid-Limburg,16,1966.46,2.5,7.54,139.2,18.02,59.38
+CR34,Midden-Noord-Brabant,11,1977.87,1.81,4.92,140.95,19.4,62.88
+CR01,Oost-Groningen,5,1965.98,1.33,3.22,136.79,12.67,29.33

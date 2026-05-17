@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw upstream data dumps (BAG gpkg ~7 GB, EP-online zip ~200 MB).
+# Re-downloaded via the fetch/profile scripts; never commit.
+# CBS typed_dataset.json stays tracked (small, see d2.tex).
+data/raw/bag/
+data/raw/ep-online/
+*.gpkg
+*.zip
