@@ -5,6 +5,7 @@
 # scripts talk to it over Bolt (config via NEO4J_* env, see scripts/neo4j_io.py).
 #
 # Typical first run:
+#     make venv            # create .venv from uv.lock (add venv-viz for the map)
 #     make neo4j-up        # start the database
 #     make corop           # fetch the CBS geography spine
 #     make kg              # geography + BAG + certificates + stats
@@ -29,17 +30,19 @@ NEO4J_CONTAINER := knoweng-neo4j
 NEO4J_IMAGE     := neo4j:5.26
 NEO4J_PASSWORD  ?= knoweng123
 
-.PHONY: help venv corop profile profile-bag profile-ep \
-        kg build-geography build-bag build-certificates aggregate \
+.PHONY: help venv venv-viz corop profile profile-bag profile-ep \
+        kg build-geography build-bag build-certificates aggregate choropleth \
         neo4j-up neo4j-down neo4j-wipe clean
 
 help:
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) \
 		| awk 'BEGIN{FS=":.*?## "}{printf "  %-18s %s\n", $$1, $$2}'
 
-venv: ## create the uv venv and install the neo4j driver
-	uv venv --python 3.13
-	uv pip install neo4j
+venv: ## create .venv from pyproject/uv.lock (core pipeline deps)
+	uv sync
+
+venv-viz: ## same, plus the viz extra (geopandas/matplotlib) for the choropleth
+	uv sync --extra viz
 
 # ---------- source acquisition / profiling ----------
 
@@ -73,6 +76,11 @@ build-certificates: ## load EP-Online certificates (needs BAG)
 
 aggregate: ## materialise MunicipalityStats / COROPStats (needs all layers)
 	$(PY) -m scripts.aggregate_stats --snapshot-date $(BAG_SNAPSHOT) -v
+
+# ---------- visual analytics ----------
+
+choropleth: ## render the RQ2 building-age deviation map (needs venv-viz)
+	$(PY) -m scripts.build_choropleth
 
 # ---------- database lifecycle ----------
 

@@ -1,0 +1,40 @@
+// Instance excerpt: one COROP (CR26 Agglomeratie 's-Gravenhage) with two
+// municipalities that look nothing alike = RQ1/RQ2 in one picture.
+//   dot -Tpdf figures/instance.dot -o figures/instance.pdf
+digraph instance {
+    rankdir=LR;
+    bgcolor="transparent";
+    node [shape=box, style="rounded,filled", fontname="Helvetica",
+          fontsize=11, margin="0.12,0.07"];
+    edge [fontname="Helvetica", fontsize=9, color="#555555"];
+
+    corop [label="COROP CR26\nAgglomeratie 's-Gravenhage",
+           fillcolor="#dCe3f3", color="#101073"];
+    cstat [label="COROPStats\nmean bouwjaar 1972.8\nsigma 13.9 yr",
+           fillcolor="#e6e6e6", color="#555555"];
+    // z = (muni avg - 1972.8) / 13.9
+
+    dh   [label="Municipality\nDen Haag (GM0518)", fillcolor="#dCe3f3", color="#101073"];
+    pn   [label="Municipality\nPijnacker-Nootdorp (GM1926)", fillcolor="#dCe3f3", color="#101073"];
+
+    dhs  [label="MunicipalityStats\navg bouwjaar 1959.9\nn = 271,265\nenergy ord. 7.44  (z = -0.9)",
+          fillcolor="#fde0d0", color="#c81818"];
+    pns  [label="MunicipalityStats\navg bouwjaar 1992.4\nn = 23,186\nenergy ord. 6.30  (z = +1.4)",
+          fillcolor="#dCe7d0", color="#2a8000"];
+
+    cstat -> corop [label="STATS_OF", style=dashed];
+    dh -> corop [label="PART_OF_COROP"];
+    pn -> corop [label="PART_OF_COROP"];
+    dhs -> dh [label="STATS_OF", style=dashed];
+    pns -> pn [label="STATS_OF", style=dashed];
+
+    // event-node design: one Pand, two dated certificates
+    pand [label="Pand\n0518100000\n(Den Haag)", fillcolor="#fde0d0", color="#c81818"];
+    c1   [label="EnergyCertificate\nreg 2015-03  class F", fillcolor="#fff3c4", color="#b58900"];
+    c2   [label="EnergyCertificate\nreg 2022-08  class C", fillcolor="#fff3c4", color="#b58900"];
+    pand -> dh [label="LOCATED_IN"];
+    c1 -> pand [label="FOR_PAND"];
+    c2 -> pand [label="FOR_PAND"];
+
+    { rank=same; dhs; pns; }
+}

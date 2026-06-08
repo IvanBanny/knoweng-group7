@@ -224,3 +224,7 @@ data/raw/bag/
 data/raw/ep-online/
 *.gpkg
 *.zip
+
+# Municipality boundary GeoJSON cached by scripts/build_choropleth.py
+# (re-fetched from cartomap on demand; not an upstream payload we curate).
+data/raw/geo/

@@ -1,0 +1,38 @@
+// HousingKG-NL ontology (PG-Schema kg_schema.pgs). Render:
+//   dot -Tpdf figures/schema.dot -o figures/schema.pdf
+digraph schema {
+    rankdir=TB;
+    bgcolor="transparent";
+    node [shape=box, style="rounded,filled", fontname="Helvetica",
+          fontsize=12, margin="0.12,0.06", penwidth=1.2];
+    edge [fontname="Helvetica", fontsize=10, color="#555555", penwidth=1.1];
+
+    // Administrative geography (CBS 86247NED)
+    Province     [fillcolor="#dCe3f3", color="#101073"];
+    COROP        [fillcolor="#dCe3f3", color="#101073"];
+    Municipality [fillcolor="#dCe3f3", color="#101073"];
+
+    // Physical stock (BAG)
+    Pand            [label="Pand\n(building)",   fillcolor="#fde0d0", color="#c81818"];
+    Verblijfsobject [label="Verblijfsobject\n(dwelling)", fillcolor="#fde0d0", color="#c81818"];
+
+    // Energy (EP-Online)
+    EnergyCertificate [label="EnergyCertificate\n(dated event node)",
+                       fillcolor="#fff3c4", color="#b58900"];
+
+    // Derived aggregates
+    MunicipalityStats [label="MunicipalityStats\n(derived)", fillcolor="#e6e6e6", color="#555555"];
+    COROPStats        [label="COROPStats\n(derived)",        fillcolor="#e6e6e6", color="#555555"];
+
+    Municipality -> COROP        [label="PART_OF_COROP"];
+    COROP        -> Province      [label="PART_OF_PROVINCE"];
+    Pand            -> Municipality [label="LOCATED_IN"];
+    Verblijfsobject -> Pand         [label="IN_PAND"];
+    EnergyCertificate -> Pand            [label="FOR_PAND (1/n)"];
+    EnergyCertificate -> Verblijfsobject [label="FOR_VBO"];
+    MunicipalityStats -> Municipality [label="STATS_OF", style=dashed];
+    COROPStats        -> COROP        [label="STATS_OF", style=dashed];
+
+    { rank=same; Pand; EnergyCertificate; }
+    { rank=same; MunicipalityStats; Municipality; }
+}
