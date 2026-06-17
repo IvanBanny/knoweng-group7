@@ -11,13 +11,19 @@ dated event carrying `registratiedatum`/`geldig_tot`. The "latest valid
 certificate per building" rule is applied downstream in
 `aggregate_stats.py`, which keeps the multi-cert history queryable.
 
-Linkage hierarchy (the Clean-Clean ER outcome, L7):
-    1. BAGPandIDs present  -> FOR_PAND to each matching Pand, weight 1/n
-    2. else BAGVerblijfsobjectID -> FOR_VBO to the matching Verblijfsobject
-    3. else                -> certificate node stays orphan (the unresolved /
-                              labelled-null class; address-only fallback TBD)
-Edges are only created to buildings already present in the residential
-cohort, so `scripts/build_bag.py` must run first.
+Linkage hierarchy (Clean-Clean ER, L7), first match wins:
+    1. BAGPandIDs present and matched -> FOR_PAND to each matched Pand, weight 1/n
+    2. else BAGVerblijfsobjectID matched -> FOR_VBO to the Verblijfsobject
+    3. else -> mint a labelled-null Pand (`:Pand:LabelledNull`) keyed by the
+               normalised address, linked by FOR_PAND. This is the canonical
+               universal solution from data exchange (L4) - the cert stays
+               queryable and the null carries the unresolved address as a
+               forensic key, so a later BAG snapshot can re-link it. A cert with
+               no usable address is keyed by its certificate id instead, so
+               distinct unknowns stay distinct.
+Step 1 matches real Panden only (`:LabelledNull` excluded), so a re-run fills
+gaps and never chains a null onto a null. Steps 1-2 link to buildings already in
+the residential cohort, so `scripts/build_bag.py` must run first.
 
 Scope: residential certificates only (`Gebouwklasse = "W"`), matching the
 woonfunctie BAG filter. Certificates without a valid `Energieklasse` are
@@ -34,6 +40,7 @@ import argparse
 import hashlib
 import io
 import logging
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -68,17 +75,38 @@ MERGE (c:EnergyCertificate {certificate_id: row.cid})
       c.warmtebehoefte            = row.warmtebehoefte,
       c.thermische_oppervlakte    = row.thermische_oppervlakte
 WITH c, row
+// 1. Resolve to real residential Panden, never to a labelled null
 CALL (c, row) {
     UNWIND row.pand_ids AS pid
     MATCH (p:Pand {pand_identificatie: pid})
+    WHERE NOT p:LabelledNull
     MERGE (c)-[r:FOR_PAND]->(p)
     SET   r.weight = row.pand_weight
+    RETURN count(p) AS np
 }
-CALL (c, row) {
-    WITH c, row
-    WHERE size(row.pand_ids) = 0 AND row.vbo_id IS NOT NULL
+// 2. VBO fallback when no real Pand resolved - covers a missing pand-id and a
+//    pand-id sitting outside the residential cohort
+CALL (c, row, np) {
+    WITH c, row, np
+    WHERE np = 0 AND row.vbo_id IS NOT NULL
     MATCH (v:Verblijfsobject {vbo_identificatie: row.vbo_id})
     MERGE (c)-[:FOR_VBO]->(v)
+    RETURN count(v) AS nv
+}
+// 3. Otherwise mint or reuse the labelled-null Pand (canonical universal
+//    solution) - the null carries the unresolved address as a forensic key
+CALL (c, row, np, nv) {
+    WITH c, row, np, nv
+    WHERE np = 0 AND nv = 0
+    MERGE (ln:Pand:LabelledNull {pand_identificatie: row.null_pand_id})
+      ON CREATE SET ln.is_labelled_null = true,
+                    ln.addr_key         = row.addr_key,
+                    ln.addr_postcode    = row.addr_postcode,
+                    ln.addr_huisnummer  = row.addr_huisnummer,
+                    ln.addr_huisletter  = row.addr_huisletter,
+                    ln.addr_toevoeging  = row.addr_toevoeging
+    MERGE (c)-[r:FOR_PAND]->(ln)
+      SET   r.weight = 1.0, r.labelled_null = true
 }
 """
 
@@ -114,6 +142,41 @@ def _pand_ids(raw: str | None) -> list[str]:
     if not raw:
         return []
     return [p for p in raw.replace(",", " ").split() if p]
+
+
+def _norm_addr(raw: dict) -> dict:
+    """Normalise the EP address fields into a stable record-linkage key.
+
+    Postcode is uppercased and stripped of all whitespace, huisnummer is
+    integer-cast, letter and toevoeging are uppercased, empty becomes None.
+    `addr_key` is the joined canonical form that keys the labelled-null Pand -
+    None when no postcode plus number survives.
+    """
+    pc = re.sub(r"\s+", "", (raw.get("Postcode") or "").upper()) or None
+    hn_raw = (raw.get("Huisnummer") or "").strip()
+    try:
+        hn = int(hn_raw)
+    except ValueError:
+        hn = None
+    hl = (raw.get("Huisletter") or "").strip().upper() or None
+    tv = (raw.get("Huisnummertoevoeging") or "").strip().upper() or None
+    key = None
+    if pc and hn is not None:
+        key = "|".join(p for p in (pc, str(hn), hl or "", tv or "") if p is not None)
+    return {
+        "addr_key":        key,
+        "addr_postcode":   pc,
+        "addr_huisnummer": hn,
+        "addr_huisletter": hl,
+        "addr_toevoeging": tv,
+    }
+
+
+def _null_pand_id(addr_key: str | None, cid: str) -> str:
+    """Stable id for the labelled-null Pand - shared per address, else per cert."""
+    if addr_key:
+        return "NULL-PC-" + hashlib.sha1(addr_key.encode("utf-8")).hexdigest()
+    return "NULL-CID-" + cid
 
 
 def _cert_id(row: dict) -> str:
@@ -160,8 +223,10 @@ def _stream_certs(zip_path: Path, limit: int | None) -> Iterator[dict]:
                 continue
             pids = _pand_ids(raw.get("BAGPandIDs"))
             vbo = (raw.get("BAGVerblijfsobjectID") or "").strip() or None
+            cid = _cert_id(raw)
+            addr = _norm_addr(raw)
             yield {
-                "cid":                       _cert_id(raw),
+                "cid":                       cid,
                 "opnamedatum":               opn,
                 "registratiedatum":          reg,
                 "geldig_tot":                _date(raw.get("GeldigTot")),
@@ -179,6 +244,8 @@ def _stream_certs(zip_path: Path, limit: int | None) -> Iterator[dict]:
                 "pand_ids":                  pids,
                 "pand_weight":               (1.0 / len(pids)) if pids else None,
                 "vbo_id":                    vbo,
+                "null_pand_id":              _null_pand_id(addr["addr_key"], cid),
+                **addr,
             }
             kept += 1
             if limit and kept >= limit:
@@ -212,8 +279,10 @@ def build(zip_path: Path, snapshot_date: str, limit: int | None,
     counts, _, _ = driver.execute_query(
         """
         RETURN COUNT { (n:EnergyCertificate) } AS certs,
-               COUNT { (:EnergyCertificate)-[:FOR_PAND]->() } AS for_pand,
+               COUNT { (:EnergyCertificate)-[:FOR_PAND]->(p:Pand WHERE NOT p:LabelledNull) } AS for_real_pand,
                COUNT { (:EnergyCertificate)-[:FOR_VBO]->()  } AS for_vbo,
+               COUNT { (:EnergyCertificate)-[:FOR_PAND]->(:LabelledNull) } AS for_null,
+               COUNT { (n:LabelledNull) } AS null_pands,
                COUNT { (c:EnergyCertificate)
                        WHERE NOT (c)-[:FOR_PAND]->() AND NOT (c)-[:FOR_VBO]->()
                      } AS orphan
@@ -221,9 +290,11 @@ def build(zip_path: Path, snapshot_date: str, limit: int | None,
         database_=neo4j_io.database(),
     )
     rec = counts[0]
-    LOGGER.info("EP loaded: %d rows streamed; %d cert nodes, "
-                "%d FOR_PAND edges, %d FOR_VBO edges, %d orphan certs",
-                sent, rec["certs"], rec["for_pand"], rec["for_vbo"], rec["orphan"])
+    LOGGER.info("EP loaded: %d rows streamed; %d cert nodes, %d FOR_PAND(real) "
+                "edges, %d FOR_VBO edges, %d FOR_PAND(null) edges, "
+                "%d labelled-null Pand nodes, %d orphan certs",
+                sent, rec["certs"], rec["for_real_pand"], rec["for_vbo"],
+                rec["for_null"], rec["null_pands"], rec["orphan"])
 
 
 def _parse_args(argv: list[str] | None) -> argparse.Namespace:

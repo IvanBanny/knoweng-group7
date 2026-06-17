@@ -36,6 +36,23 @@ CREATE NODE TYPE (pandType: Pand {
     status             STRING     // see schema/bag_status_enum.md
 })
 
+// Labelled-null Pand - the canonical universal solution (data exchange, L4) for
+// an EP certificate that resolves to no real Pand/VBO. It is a Pand in the
+// target schema, so :FOR_PAND still types, and it carries a labelled-null
+// identifier plus the unresolved address as a forensic key where the cadastral
+// attributes would be - those are the unknowns. The extra LabelledNull label
+// lets a query include or exclude it explicitly; it has no LOCATED_IN edge, so
+// the municipality and COROP stats never count it.
+CREATE NODE TYPE (labelledNullPandType: Pand & LabelledNull {
+    pand_identificatie STRING,           // "NULL-PC-"<addr-hash> | "NULL-CID-"<cert>
+    is_labelled_null   BOOLEAN,
+    addr_key           STRING  OPTIONAL,
+    addr_postcode      STRING  OPTIONAL,
+    addr_huisnummer    INT     OPTIONAL,
+    addr_huisletter    STRING  OPTIONAL,
+    addr_toevoeging    STRING  OPTIONAL
+})
+
 CREATE NODE TYPE (vboType: Verblijfsobject {
     vbo_identificatie  STRING,
     oppervlakte        FLOAT,     // m^2 floor area
@@ -86,15 +103,18 @@ CREATE NODE TYPE (muStatType: MunicipalityStats {
     avg_bouwjaar               FLOAT,
     median_bouwjaar            INT,
     avg_oppervlakte            FLOAT,
-    residential_count          INT,
-    cert_coverage              FLOAT,         // certs / residential_count
-    energieklasse_ordinal_mean FLOAT,         // 1=A++++ to 11=G, NULL if no certs
+    residential_pand           INT,           // Pand count (cert_coverage denominator)
+    residential_count          INT,           // Verblijfsobject count
+    pand_with_cert             INT,           // Pand with >=1 resolved certificate
+    cert_coverage              FLOAT,         // pand_with_cert / residential_pand
+    energieklasse_ordinal_mean FLOAT,         // 1=A+++++ to 12=G, NULL if no certs
     avg_berekende_co2          FLOAT OPTIONAL
 })
 
 CREATE NODE TYPE (corStatType: COROPStats {
     code                       STRING,
     snapshot_date              DATE,
+    n_municipalities           INT,           // municipalities aggregated into this COROP
     avg_bouwjaar_mean          FLOAT,         // mean over municipalities
     avg_bouwjaar_stddev        FLOAT,
     avg_oppervlakte_mean       FLOAT,
@@ -114,12 +134,18 @@ CREATE EDGE TYPE (:vboType)-[inPand: IN_PAND]->(:pandType)
 
 CREATE EDGE TYPE (:certType)-[forVbo: FOR_VBO]->(:vboType)
 CREATE EDGE TYPE (:certType)-[forPand: FOR_PAND]->(:pandType)
+CREATE EDGE TYPE (:certType)-[forNullPand: FOR_PAND]->(:labelledNullPandType)
 
 CREATE EDGE TYPE (:muStatType)-[muStatsOf: STATS_OF]->(:municipalityType)
 CREATE EDGE TYPE (:corStatType)-[corStatsOf: STATS_OF]->(:coropType)
 
-CREATE EDGE TYPE (:pandType)-[fromSnap: FROM_SNAPSHOT]->(:snapshotType)
-CREATE EDGE TYPE (:certType)-[certFromSnap: FROM_SNAPSHOT]->(:snapshotType)
+// Provenance is recorded once per source on the Snapshot node, attached to the
+// small geography spine (Municipality -> CBS Snapshot). Pand, Verblijfsobject
+// and EnergyCertificate are deliberately left unedged to their Snapshot - an
+// 8M- and 5M-edge fan-in would build a write-hostile supernode. The snapshot a
+// fact belongs to is recovered from the single per-source Snapshot node plus
+// the pinned SHA-256 manifest.
+CREATE EDGE TYPE (:municipalityType)-[fromSnap: FROM_SNAPSHOT]->(:snapshotType)
 
 
 // ---------- Keys, cardinalities and check constraints ----------
@@ -127,10 +153,14 @@ CREATE EDGE TYPE (:certType)-[certFromSnap: FROM_SNAPSHOT]->(:snapshotType)
 FOR (x: provinceType)     EXCLUSIVE MANDATORY SINGLETON x.code
 FOR (x: coropType)        EXCLUSIVE MANDATORY SINGLETON x.code
 FOR (x: municipalityType) EXCLUSIVE MANDATORY SINGLETON x.code
-FOR (x: pandType)         EXCLUSIVE MANDATORY SINGLETON x.pand_identificatie
-FOR (x: vboType)          EXCLUSIVE MANDATORY SINGLETON x.vbo_identificatie
-FOR (x: certType)         EXCLUSIVE MANDATORY SINGLETON x.certificate_id
+FOR (x: pandType)            EXCLUSIVE MANDATORY SINGLETON x.pand_identificatie
+FOR (x: labelledNullPandType) EXCLUSIVE MANDATORY SINGLETON x.pand_identificatie
+FOR (x: vboType)             EXCLUSIVE MANDATORY SINGLETON x.vbo_identificatie
+FOR (x: certType)            EXCLUSIVE MANDATORY SINGLETON x.certificate_id
 
+// Real-Pand value constraints, cadastral Panden only - a labelledNullPand
+// (label expression Pand & LabelledNull) is exempt by design, its bouwjaar and
+// status are the labelled nulls (the unknowns).
 FOR (x: pandType) MANDATORY x.bouwjaar >= 1000 AND x.bouwjaar <= 2100
 FOR (x: vboType)  MANDATORY x.oppervlakte > 0 AND x.oppervlakte < 100000
 FOR (x: certType) MANDATORY x.energieklasse IN

@@ -17,6 +17,7 @@ PY      := .venv/bin/python
 DATA    := data
 RAW     := $(DATA)/raw
 PROC    := $(DATA)/processed
+MANIFEST := $(DATA)/manifests
 
 CBS_YEAR     := 2026
 COROP_CSV    := $(DATA)/gemeente_corop_$(CBS_YEAR).csv
@@ -32,7 +33,7 @@ NEO4J_PASSWORD  ?= knoweng123
 
 .PHONY: help venv venv-viz corop profile profile-bag profile-ep \
         kg build-geography build-bag build-certificates aggregate choropleth \
-        neo4j-up neo4j-down neo4j-wipe clean
+        manifest neo4j-up neo4j-down neo4j-wipe clean
 
 help:
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) \
@@ -81,6 +82,17 @@ aggregate: ## materialise MunicipalityStats / COROPStats (needs all layers)
 
 choropleth: ## render the RQ2 building-age deviation map (needs venv-viz)
 	$(PY) -m scripts.build_choropleth
+
+# ---------- provenance ----------
+
+manifest: ## pin SHA-256 of every raw snapshot input (one file per snapshot)
+	@mkdir -p $(MANIFEST)
+	sha256sum $(BAG_GPKG) > $(MANIFEST)/bag-$(BAG_SNAPSHOT).sha256
+	sha256sum $(EP_ZIP)   > $(MANIFEST)/ep-online-$(EP_SNAPSHOT).sha256
+	sha256sum $(RAW)/cbs/86247NED/$(CBS_SNAPSHOT)/typed_dataset.json $(COROP_CSV) \
+		> $(MANIFEST)/cbs-$(CBS_SNAPSHOT).sha256 2>/dev/null \
+		|| sha256sum $(COROP_CSV) > $(MANIFEST)/cbs-$(CBS_SNAPSHOT).sha256
+	@echo "wrote manifests to $(MANIFEST)/"
 
 # ---------- database lifecycle ----------
 
